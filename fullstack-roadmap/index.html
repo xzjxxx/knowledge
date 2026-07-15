@@ -1,0 +1,6091 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="全栈 + 硬件 + 算法知识体系">
+      
+      
+      
+      
+        <link rel="prev" href="..">
+      
+      
+        <link rel="next" href="../algorithms/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
+    
+    
+      
+        <title>全栈路线 - 学习知识库</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.484c7ddc.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href=".." title="学习知识库" class="md-header__button md-logo" aria-label="学习知识库" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            学习知识库
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              全栈路线
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+    
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active">
+      <a href="./" class="md-tabs__link">
+        
+  
+  
+    
+  
+  全栈路线
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../algorithms/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  算法
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../analog-electronics/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  模拟电子
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../power-electronics/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  电力电子
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../hardware-engineering/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  硬件工程
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../fpga/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  FPGA
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../git/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Git
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../music/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  声乐
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../fitness/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  健身
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../agent-engineering/" class="md-tabs__link">
+          
+  
+  
+    
+  
+  Agent 工程
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="学习知识库" class="md-nav__button md-logo" aria-label="学习知识库" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    学习知识库
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    全栈路线
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    全栈路线
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        软件线
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="软件线">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        前端基础
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        前端框架与工程
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        后端正向
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        后端进阶
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#devops" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DevOps
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        网络
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        系统设计
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        硬件线
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="硬件线">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        数据通道（软硬桥梁）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        模拟电子
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        电力电子
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        信号处理
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        控制理论
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        硬件工程
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fpga" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FPGA / 硬件
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        嵌入式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ai-agent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AI / Agent
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        融合参考（不是必学，是"都会了之后能做什么"）
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../algorithms/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    算法
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_3" id="__nav_3_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    算法
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithms/control/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    控制理论
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithms/control/pid/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PID 控制
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithms/image/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    图像处理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithms/image/bilateral-filter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    双边滤波
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithms/signal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    信号处理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithms/ds-algo/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数据结构
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithms/numerical/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数值计算
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../algorithms/ml/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    机器学习
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../analog-electronics/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    模拟电子
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_4" id="__nav_4_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    模拟电子
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../analog-electronics/01-pn-junction/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PN结与半导体
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../analog-electronics/01-pn-junction/semiconductor-basics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    半导体物理基础
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../analog-electronics/02-diode-applications/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    二极管应用
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../analog-electronics/03-bjt-amplifier/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    BJT 放大
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../analog-electronics/04-fet-amplifier/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FET 放大
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../analog-electronics/05-frequency-response/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    频率响应
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../analog-electronics/06-diff-and-multistage/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    差分放大
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../analog-electronics/07-negative-feedback/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    负反馈
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../analog-electronics/08-power-amps/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    功率放大
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../analog-electronics/09-opamp-internals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    集成运放
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../analog-electronics/10-opamp-linear/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    运放线性应用
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../analog-electronics/11-opamp-nonlinear/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    运放非线性应用
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../analog-electronics/12-dc-power-supply/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    直流稳压电源
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../analog-electronics/13-analog-ic-design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    模拟IC设计
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../analog-electronics/14-rf-circuits/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    射频电路
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../analog-electronics/15-mixed-signal/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    混合信号
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../power-electronics/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    电力电子
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_5" id="__nav_5_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    电力电子
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../power-electronics/01-power-devices/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    功率器件
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../power-electronics/02-dcdc-non-isolated/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DC-DC 非隔离
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../power-electronics/03-dcdc-isolated/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DC-DC 隔离
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../power-electronics/04-acdc-rectifiers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AC-DC 整流
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../power-electronics/05-dcac-inverters/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DC-AC 逆变
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../power-electronics/06-acac-converters/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    AC-AC 变换
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../power-electronics/07-pwm-modulation/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PWM 调制
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../power-electronics/08-resonant-soft-switching/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    谐振与软开关
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../power-electronics/09-magnetics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    磁性元件
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../power-electronics/10-modeling-control/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    建模与控制
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../power-electronics/11-thermal-reliability/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    热管理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../power-electronics/12-emc-pcb/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    EMC 与 PCB
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../power-electronics/13-multilevel/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    多电平变换器
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../power-electronics/14-renewable-energy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    新能源
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../power-electronics/15-motor-drives/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    电机驱动
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_6" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../hardware-engineering/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    硬件工程
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_6" id="__nav_6_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    硬件工程
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hardware-engineering/01-components/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    元器件选型
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hardware-engineering/02-schematic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    原理图设计
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hardware-engineering/03-pcb-stackup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PCB 叠层
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hardware-engineering/04-placement/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PCB 布局
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hardware-engineering/05-routing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    PCB 布线
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hardware-engineering/06-high-speed/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    高速信号
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hardware-engineering/07-signal-integrity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    信号完整性
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hardware-engineering/08-power-integrity/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    电源完整性
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hardware-engineering/09-emc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    EMC 设计
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hardware-engineering/10-dfm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DFM
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hardware-engineering/11-testing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    硬件测试
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hardware-engineering/12-manufacturing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    制造工艺
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hardware-engineering/13-eda-tools/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    EDA 工具
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hardware-engineering/14-reliability/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    可靠性
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../hardware-engineering/15-project-workflow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    项目全流程
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_7" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../fpga/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FPGA
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_7" id="__nav_7_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    FPGA
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fpga/01-digital-logic/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数字电路基础
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fpga/02-verilog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Verilog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fpga/03-fpga-architecture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FPGA 架构
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fpga/04-vivado-flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Vivado 流程
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fpga/05-comb-sequential/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    组合时序逻辑
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fpga/06-fsm/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    状态机
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fpga/07-testbench/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Testbench
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fpga/08-interfaces/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    常用接口
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fpga/09-timing-basics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    时序约束
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fpga/10-timing-closure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    时序收敛
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fpga/11-sta/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    静态时序分析
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fpga/12-advanced-interfaces/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    高速接口
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fpga/13-dsp-image/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    DSP与图像
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fpga/14-hls/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    HLS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fpga/15-soc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    SoC与验证
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../git/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Git
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_8" id="__nav_8_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Git
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../git/01-three-areas-and-basics/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    三大区域与基础
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../git/02-branch-and-merge/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    分支与合并
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../git/03-remote-collaboration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    远程协作
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../git/04-undo-and-reset/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    撤销与回退
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../git/05-rebase/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    变基
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../git/06-stash-cherry-pick-tag/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Stash/Cherry-Pick/Tag
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../git/07-reflog/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reflog
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../git/08-workflow-strategies/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    工作流策略
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../git/09-submodule/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Submodule
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../git/10-bisect/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Bisect
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../git/11-hooks/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Git Hooks
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../git/12-internals/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    内部原理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../git/13-performance-and-scale/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    性能与规模
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../git/14-security/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    安全实践
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../git/15-toolchain/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    工具链
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_9" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../music/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    声乐
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_9" id="__nav_9_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    声乐
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../music/01-breathing/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    发声基础
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../music/02-vocal-registers/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    胸声/头声/混声
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../music/03-resonance/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    共鸣
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../music/04-passaggio/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    换声点
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../music/05-vocal-techniques/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    发声技巧
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../music/06-ear-training/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    音准与节奏
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../music/07-song-practice/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    歌曲实践
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../music/08-music-theory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    乐理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../music/09-vocal-health/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    嗓音保护
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../music/10-headphones/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    监听与耳机
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_10" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../fitness/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    健身
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_10" id="__nav_10_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    健身
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fitness/fitness-plan-fat-loss/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    减脂增肌计划
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+        
+      
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_11" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../agent-engineering/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Agent 工程
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_11" id="__nav_11_label" tabindex="0">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Agent 工程
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../agent-engineering/context-engineering/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    上下文工程
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../agent-engineering/context-engineering/system-prompt-design/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    System Prompt 设计
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        软件线
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="软件线">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        前端基础
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        前端框架与工程
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        后端正向
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        后端进阶
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#devops" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        DevOps
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        网络
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        系统设计
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        硬件线
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="硬件线">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        数据通道（软硬桥梁）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        模拟电子
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        电力电子
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_13" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        信号处理
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_14" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        控制理论
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_15" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        硬件工程
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#fpga" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        FPGA / 硬件
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_16" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        嵌入式
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ai-agent" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        AI / Agent
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_17" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        融合参考（不是必学，是"都会了之后能做什么"）
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="_1">全栈工程师学习路线<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<blockquote>
+<p>软件 + 硬件全栈。你的 FPGA/算法背景是核心差异。</p>
+<p><strong>每个主题独立学，不串联。</strong> 融合例子只作参考，不是学习路径。</p>
+</blockquote>
+<hr />
+<h2 id="_2">软件线<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<h3 id="_3">前端基础<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>主题</th>
+<th>难度</th>
+<th>核心内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>HTML + CSS</td>
+<td>⭐</td>
+<td>语义化标签、Flexbox、Grid、响应式、伪类、动画</td>
+</tr>
+<tr>
+<td>2</td>
+<td>CSS 预处理器</td>
+<td>⭐</td>
+<td>Sass / Less — 变量、嵌套、Mixin、函数</td>
+</tr>
+<tr>
+<td>3</td>
+<td>JavaScript 核心</td>
+<td>⭐⭐⭐</td>
+<td>变量提升/闭包/作用域链、原型链、this、Event Loop、Promise/async-await、迭代器/生成器、Proxy/Reflect</td>
+</tr>
+<tr>
+<td>4</td>
+<td>DOM 与 BOM</td>
+<td>⭐⭐</td>
+<td>事件流/委托、DOM 操作/性能优化、IntersectionObserver、window/document/navigator</td>
+</tr>
+<tr>
+<td>5</td>
+<td>浏览器原理</td>
+<td>⭐⭐⭐⭐</td>
+<td>渲染管线、回流重绘、合成层、V8 JIT GC、缓存策略、同源策略</td>
+</tr>
+<tr>
+<td>6</td>
+<td>TypeScript</td>
+<td>⭐⭐⭐</td>
+<td>类型系统、泛型、工具类型、类型体操基础、声明文件</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Node.js 基础</td>
+<td>⭐⭐</td>
+<td>CommonJS/ESM、Stream、Buffer、EventEmitter、child_process</td>
+</tr>
+<tr>
+<td>8</td>
+<td>包管理器</td>
+<td>⭐</td>
+<td>npm / yarn / pnpm — 依赖管理、lock 文件、workspace、发布包</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_4">前端框架与工程<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>主题</th>
+<th>难度</th>
+<th>核心内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>9</td>
+<td>React</td>
+<td>⭐⭐⭐⭐</td>
+<td>组件化、JSX、Hooks 体系、组件通信、Context、Suspense、Fiber 原理</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Vue</td>
+<td>⭐⭐⭐⭐</td>
+<td>响应式原理、Composition API、模板编译、虚拟 DOM diff</td>
+</tr>
+<tr>
+<td>11</td>
+<td>前端路由</td>
+<td>⭐⭐</td>
+<td>React Router / Vue Router、hash/history 模式、路由守卫、懒加载</td>
+</tr>
+<tr>
+<td>12</td>
+<td>状态管理</td>
+<td>⭐⭐⭐</td>
+<td>Redux/Zustand/Pinia — 不可变数据、中间件、持久化</td>
+</tr>
+<tr>
+<td>13</td>
+<td>前端项目结构</td>
+<td>⭐⭐</td>
+<td>组件拆分、目录规范、模块依赖、Monorepo 入门</td>
+</tr>
+<tr>
+<td>14</td>
+<td>构建工具</td>
+<td>⭐⭐⭐</td>
+<td>Vite / Webpack / Turbopack — HMR、Tree Shaking、代码分割、SourceMap</td>
+</tr>
+<tr>
+<td>15</td>
+<td>前端性能优化</td>
+<td>⭐⭐⭐⭐</td>
+<td>懒加载、图片优化、CDN、预加载/预渲染、Core Web Vitals、Bundle 分析</td>
+</tr>
+<tr>
+<td>16</td>
+<td>前端安全</td>
+<td>⭐⭐⭐</td>
+<td>XSS、CSRF、点击劫持、CSP、SameSite Cookie</td>
+</tr>
+<tr>
+<td>17</td>
+<td>前端测试</td>
+<td>⭐⭐⭐</td>
+<td>Vitest / Jest、组件测试、E2E（Playwright / Cypress）</td>
+</tr>
+<tr>
+<td>18</td>
+<td>PWA</td>
+<td>⭐⭐⭐</td>
+<td>Service Worker、离线缓存、推送通知、manifest</td>
+</tr>
+<tr>
+<td>19</td>
+<td>微前端</td>
+<td>⭐⭐⭐⭐</td>
+<td>Module Federation、qiankun / wujie、子应用隔离、共享依赖</td>
+</tr>
+<tr>
+<td>20</td>
+<td>跨端开发</td>
+<td>⭐⭐⭐</td>
+<td>Tauri / Electron / Flutter / React Native 对比与选型</td>
+</tr>
+<tr>
+<td>21</td>
+<td>前端监控</td>
+<td>⭐⭐⭐</td>
+<td>埋点、错误采集、性能上报、SourceMap 还原</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_5">后端正向<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>主题</th>
+<th>难度</th>
+<th>核心内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>22</td>
+<td>Python 深入</td>
+<td>⭐⭐⭐</td>
+<td>装饰器、上下文管理器、元类、GIL、asyncio、类型注解进阶</td>
+</tr>
+<tr>
+<td>23</td>
+<td>FastAPI / Django</td>
+<td>⭐⭐⭐</td>
+<td>路由、中间件、依赖注入、Pydantic、ORM、Admin 后台</td>
+</tr>
+<tr>
+<td>24</td>
+<td>REST API 设计</td>
+<td>⭐⭐</td>
+<td>URL 规范、状态码、分页/过滤/排序、版本化、OpenAPI/Swagger</td>
+</tr>
+<tr>
+<td>25</td>
+<td>GraphQL</td>
+<td>⭐⭐⭐</td>
+<td>Schema、Resolver、DataLoader、N+1 问题、Subscription</td>
+</tr>
+<tr>
+<td>26</td>
+<td>gRPC</td>
+<td>⭐⭐⭐</td>
+<td>Protobuf、双向流、HTTP/2、与 REST 的对比选型</td>
+</tr>
+<tr>
+<td>27</td>
+<td>认证与授权</td>
+<td>⭐⭐⭐</td>
+<td>Session/Cookie、JWT、OAuth2 授权码流程、SSO、RBAC/ABAC</td>
+</tr>
+<tr>
+<td>28</td>
+<td>SQL 全面</td>
+<td>⭐⭐⭐</td>
+<td>表设计范式、JOIN 进阶、窗口函数、CTE、EXPLAIN、索引优化、事务隔离级别</td>
+</tr>
+<tr>
+<td>29</td>
+<td>PostgreSQL 深入</td>
+<td>⭐⭐⭐⭐</td>
+<td>JSONB、全文搜索、分区表、PL/pgSQL、复制与高可用</td>
+</tr>
+<tr>
+<td>30</td>
+<td>NoSQL</td>
+<td>⭐⭐⭐</td>
+<td>MongoDB — 文档模型、聚合管道、索引；Redis 见后</td>
+</tr>
+<tr>
+<td>31</td>
+<td>ORM 与迁移</td>
+<td>⭐⭐</td>
+<td>SQLAlchemy / Prisma / Alembic — 模型定义、迁移、查询优化</td>
+</tr>
+<tr>
+<td>32</td>
+<td>WebSocket</td>
+<td>⭐⭐⭐</td>
+<td>握手、帧格式、房间管理、广播、心跳保活</td>
+</tr>
+<tr>
+<td>33</td>
+<td>SSE（Server-Sent Events）</td>
+<td>⭐⭐</td>
+<td>EventStream、自动重连、和 WebSocket 的适用对比</td>
+</tr>
+<tr>
+<td>34</td>
+<td>任务队列</td>
+<td>⭐⭐⭐</td>
+<td>Celery / Bull / RabbitMQ — 生产者消费者、延迟任务、重试/死信</td>
+</tr>
+<tr>
+<td>35</td>
+<td>定时任务</td>
+<td>⭐</td>
+<td>Cron、APScheduler、调度器选型</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_6">后端进阶<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>主题</th>
+<th>难度</th>
+<th>核心内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>36</td>
+<td>缓存（Redis）</td>
+<td>⭐⭐⭐</td>
+<td>五种数据结构、过期策略、持久化（RDB/AOF）、分布式锁、缓存穿透/击穿/雪崩</td>
+</tr>
+<tr>
+<td>37</td>
+<td>消息队列</td>
+<td>⭐⭐⭐⭐</td>
+<td>RabbitMQ / Kafka / Pulsar — 吞吐/延迟/可靠性权衡、消费者组、重平衡</td>
+</tr>
+<tr>
+<td>38</td>
+<td>微服务</td>
+<td>⭐⭐⭐⭐</td>
+<td>服务拆分原则、服务发现、配置中心、网关、熔断/限流/降级</td>
+</tr>
+<tr>
+<td>39</td>
+<td>分布式事务</td>
+<td>⭐⭐⭐⭐</td>
+<td>2PC/3PC、TCC、Saga、本地消息表、Seata</td>
+</tr>
+<tr>
+<td>40</td>
+<td>设计模式</td>
+<td>⭐⭐⭐</td>
+<td>单例/工厂/策略/观察者/适配器等常用模式、与框架源码结合</td>
+</tr>
+<tr>
+<td>41</td>
+<td>并发编程</td>
+<td>⭐⭐⭐</td>
+<td>多线程/多进程/协程、锁、线程池、Python asyncio / Go goroutine</td>
+</tr>
+<tr>
+<td>42</td>
+<td>正则表达式</td>
+<td>⭐⭐</td>
+<td>元字符、贪婪/懒惰、捕获分组、零宽断言、性能陷阱</td>
+</tr>
+<tr>
+<td>43</td>
+<td>单元测试</td>
+<td>⭐⭐</td>
+<td>Pytest / Jest — Fixture、Mock、参数化、边界覆盖</td>
+</tr>
+<tr>
+<td>44</td>
+<td>集成测试</td>
+<td>⭐⭐⭐</td>
+<td>接口测试、数据库测试、Docker Testcontainers</td>
+</tr>
+<tr>
+<td>45</td>
+<td>内存管理</td>
+<td>⭐⭐⭐</td>
+<td>栈 vs 堆、Python GC 引用计数/分代回收、内存泄漏定位</td>
+</tr>
+<tr>
+<td>46</td>
+<td>字符编码</td>
+<td>⭐</td>
+<td>ASCII / Unicode / UTF-8 / UTF-16、字节序、乱码原因</td>
+</tr>
+</tbody>
+</table>
+<h3 id="devops">DevOps<a class="headerlink" href="#devops" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>主题</th>
+<th>难度</th>
+<th>核心内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>47</td>
+<td>Git 进阶</td>
+<td>⭐⭐</td>
+<td>分支策略（Git Flow / Trunk）、rebase vs merge、cherry-pick、bisect</td>
+</tr>
+<tr>
+<td>48</td>
+<td>Shell 脚本</td>
+<td>⭐⭐</td>
+<td>Bash 语法、变量/函数/管道/重定向、awk/sed、常见命令行工具</td>
+</tr>
+<tr>
+<td>49</td>
+<td>Linux 系统</td>
+<td>⭐⭐⭐</td>
+<td>文件系统、权限（chmod/chown）、进程管理、systemd、网络工具</td>
+</tr>
+<tr>
+<td>50</td>
+<td>Docker</td>
+<td>⭐⭐⭐</td>
+<td>Dockerfile 最佳实践、多阶段构建、docker-compose、网络/卷</td>
+</tr>
+<tr>
+<td>51</td>
+<td>容器编排（K8s）</td>
+<td>⭐⭐⭐⭐</td>
+<td>Pod/Service/Deployment/ConfigMap/Ingress、资源限制、Helm</td>
+</tr>
+<tr>
+<td>52</td>
+<td>CI/CD</td>
+<td>⭐⭐⭐</td>
+<td>GitHub Actions / GitLab CI — 流水线设计、缓存、多环境部署</td>
+</tr>
+<tr>
+<td>53</td>
+<td>Nginx</td>
+<td>⭐⭐</td>
+<td>反向代理、负载均衡、HTTPS 配置、限流、静态文件服务</td>
+</tr>
+<tr>
+<td>54</td>
+<td>云服务</td>
+<td>⭐⭐⭐</td>
+<td>阿里云 / AWS — ECS/EC2、RDS、OSS/S3、VPC、SLB/ALB</td>
+</tr>
+<tr>
+<td>55</td>
+<td>IaC（基础设施即代码）</td>
+<td>⭐⭐⭐⭐</td>
+<td>Terraform / Pulumi / CloudFormation — 声明式基础设施管理</td>
+</tr>
+<tr>
+<td>56</td>
+<td>监控告警</td>
+<td>⭐⭐⭐</td>
+<td>Prometheus + Grafana、Metrics 设计、告警规则、AlertManager</td>
+</tr>
+<tr>
+<td>57</td>
+<td>日志系统</td>
+<td>⭐⭐⭐</td>
+<td>ELK / Loki + Grafana、结构化日志、日志采集与轮转</td>
+</tr>
+<tr>
+<td>58</td>
+<td>CDN</td>
+<td>⭐⭐</td>
+<td>原理（边缘节点/回源）、缓存策略、动态加速、DDoS 防护</td>
+</tr>
+<tr>
+<td>59</td>
+<td>蓝绿/灰度发布</td>
+<td>⭐⭐⭐</td>
+<td>部署策略对比、流量切换、回滚方案</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_7">网络<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>主题</th>
+<th>难度</th>
+<th>核心内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>60</td>
+<td>计算机网络基础</td>
+<td>⭐⭐</td>
+<td>OSI 七层/TCP 四层、数据包封装</td>
+</tr>
+<tr>
+<td>61</td>
+<td>HTTP 协议</td>
+<td>⭐⭐⭐</td>
+<td>HTTP/1.1、HTTP/2（多路复用/头部压缩）、HTTP/3（QUIC）、HTTPS/TLS 握手</td>
+</tr>
+<tr>
+<td>62</td>
+<td>TCP / UDP</td>
+<td>⭐⭐⭐</td>
+<td>三次握手四次挥手、拥塞控制、滑动窗口、粘包拆包</td>
+</tr>
+<tr>
+<td>63</td>
+<td>DNS</td>
+<td>⭐⭐</td>
+<td>递归/迭代查询、缓存、CDN DNS、DoH/DoT</td>
+</tr>
+<tr>
+<td>64</td>
+<td>抓包与分析</td>
+<td>⭐⭐</td>
+<td>Wireshark / tcpdump、过滤条件、常见协议分析</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_8">系统设计<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>主题</th>
+<th>难度</th>
+<th>核心内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>65</td>
+<td>架构模式</td>
+<td>⭐⭐⭐</td>
+<td>MVC/MVVM、六边形架构、洋葱架构、CQRS、事件溯源</td>
+</tr>
+<tr>
+<td>66</td>
+<td>数据库设计进阶</td>
+<td>⭐⭐⭐⭐</td>
+<td>分库分表（ShardingSphere / MyCat）、主从复制、读写分离</td>
+</tr>
+<tr>
+<td>67</td>
+<td>负载均衡</td>
+<td>⭐⭐⭐</td>
+<td>四层 vs 七层、轮询/最小连接/一致性哈希、健康检查</td>
+</tr>
+<tr>
+<td>68</td>
+<td>系统设计面试</td>
+<td>⭐⭐⭐⭐</td>
+<td>短 URL、即时通讯、秒杀系统、视频推流、附近的人</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="_9">硬件线<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h2>
+<h3 id="_10">数据通道（软硬桥梁）<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>主题</th>
+<th>难度</th>
+<th>核心内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>69</td>
+<td>USB 通信</td>
+<td>⭐⭐</td>
+<td>HID/CDC/Bulk 传输模式、描述符、端点、PC 驱动交互</td>
+</tr>
+<tr>
+<td>70</td>
+<td>串口通信</td>
+<td>⭐⭐</td>
+<td>UART 协议、波特率、帧格式、流控、数据包设计</td>
+</tr>
+<tr>
+<td>71</td>
+<td>TCP/UDP 网络编程</td>
+<td>⭐⭐</td>
+<td>Socket API、粘包、自定义应用层协议、以太网帧</td>
+</tr>
+<tr>
+<td>72</td>
+<td>MQTT</td>
+<td>⭐⭐</td>
+<td>发布订阅模式、QoS 等级、遗嘱消息、保留消息</td>
+</tr>
+<tr>
+<td>73</td>
+<td>HTTP 客户端</td>
+<td>⭐</td>
+<td>GET/POST、请求头、超时重试、JSON 解析（设备端）</td>
+</tr>
+<tr>
+<td>74</td>
+<td>数据序列化</td>
+<td>⭐⭐</td>
+<td>Protobuf / MessagePack / JSON / CBOR — 大小/速度/兼容性对比</td>
+</tr>
+<tr>
+<td>75</td>
+<td>上位机开发</td>
+<td>⭐⭐⭐</td>
+<td>串口/网络收发数据、PyQt 或 Web 前端实时展示、波形绘制</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_11">模拟电子<a class="headerlink" href="#_11" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>主题</th>
+<th>难度</th>
+<th>核心内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>76</td>
+<td>半导体与 PN 结</td>
+<td>⭐</td>
+<td>电子/空穴、掺杂、单向导电性、击穿特性</td>
+</tr>
+<tr>
+<td>77</td>
+<td>二极管应用</td>
+<td>⭐</td>
+<td>整流、限幅、钳位、稳压二极管</td>
+</tr>
+<tr>
+<td>78</td>
+<td>BJT 三极管放大</td>
+<td>⭐⭐⭐</td>
+<td>三种组态（共射/共集/共基）、H参数小信号模型</td>
+</tr>
+<tr>
+<td>79</td>
+<td>FET 场效应管放大</td>
+<td>⭐⭐⭐</td>
+<td>MOSFET/JFET、跨导gm、高输入阻抗</td>
+</tr>
+<tr>
+<td>80</td>
+<td>频率响应</td>
+<td>⭐⭐⭐</td>
+<td>波特图、密勒效应、增益带宽积</td>
+</tr>
+<tr>
+<td>81</td>
+<td>差分放大与电流源</td>
+<td>⭐⭐⭐</td>
+<td>差模/共模、CMRR、镜像电流源</td>
+</tr>
+<tr>
+<td>82</td>
+<td>负反馈</td>
+<td>⭐⭐⭐⭐</td>
+<td>反馈类型判断、深度负反馈、相位裕度</td>
+</tr>
+<tr>
+<td>83</td>
+<td>功率放大</td>
+<td>⭐⭐⭐</td>
+<td>甲类/乙类/甲乙类、OCL/OTL</td>
+</tr>
+<tr>
+<td>84</td>
+<td>集成运放</td>
+<td>⭐⭐</td>
+<td>内部结构、虚短/虚断、GBW/SR</td>
+</tr>
+<tr>
+<td>85</td>
+<td>运放线性应用</td>
+<td>⭐⭐⭐</td>
+<td>运算电路、有源滤波器</td>
+</tr>
+<tr>
+<td>86</td>
+<td>运放非线性应用</td>
+<td>⭐⭐⭐</td>
+<td>比较器、振荡器、波形发生</td>
+</tr>
+<tr>
+<td>87</td>
+<td>直流稳压电源</td>
+<td>⭐⭐</td>
+<td>整流→滤波→稳压、线性/开关电源</td>
+</tr>
+<tr>
+<td>88</td>
+<td>模拟IC设计</td>
+<td>⭐⭐⭐⭐</td>
+<td>CMOS模拟电路、Razavi方法</td>
+</tr>
+<tr>
+<td>89</td>
+<td>高频/射频电路</td>
+<td>⭐⭐⭐⭐</td>
+<td>阻抗匹配、Smith圆图、S参数</td>
+</tr>
+<tr>
+<td>90</td>
+<td>混合信号</td>
+<td>⭐⭐⭐⭐</td>
+<td>ADC/DAC、量化噪声、采样保持</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>详细索引 → <a href="../analog-electronics/">analog-electronics/README.md</a></p>
+</blockquote>
+<h3 id="_12">电力电子<a class="headerlink" href="#_12" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>主题</th>
+<th>难度</th>
+<th>核心内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>91</td>
+<td>功率半导体器件</td>
+<td>⭐⭐</td>
+<td>二极管/MOSFET/IGBT/SiC/GaN，开关损耗与栅极驱动</td>
+</tr>
+<tr>
+<td>92</td>
+<td>DC-DC 非隔离</td>
+<td>⭐⭐⭐</td>
+<td>Buck/Boost/Buck-Boost/Cuk/SEPIC，伏秒平衡</td>
+</tr>
+<tr>
+<td>93</td>
+<td>DC-DC 隔离型</td>
+<td>⭐⭐⭐</td>
+<td>反激/正激/半桥/全桥/LLC</td>
+</tr>
+<tr>
+<td>94</td>
+<td>AC-DC 整流</td>
+<td>⭐⭐⭐</td>
+<td>二极管整流→相控整流→PWM整流，PFC</td>
+</tr>
+<tr>
+<td>95</td>
+<td>DC-AC 逆变</td>
+<td>⭐⭐⭐</td>
+<td>SPWM→SVPWM→并网，死区补偿</td>
+</tr>
+<tr>
+<td>96</td>
+<td>PWM 调制</td>
+<td>⭐⭐⭐</td>
+<td>载波调制/SVPWM/DPWM/特定谐波消除</td>
+</tr>
+<tr>
+<td>97</td>
+<td>谐振与软开关</td>
+<td>⭐⭐⭐⭐</td>
+<td>ZVS/ZCS/LLC/准谐振</td>
+</tr>
+<tr>
+<td>98</td>
+<td>磁性元件设计</td>
+<td>⭐⭐⭐⭐</td>
+<td>磁芯选型/变压器/电感/集肤效应</td>
+</tr>
+<tr>
+<td>99</td>
+<td>建模与控制</td>
+<td>⭐⭐⭐⭐</td>
+<td>状态空间平均/小信号/环路补偿/数字控制</td>
+</tr>
+<tr>
+<td>100</td>
+<td>热管理与可靠性</td>
+<td>⭐⭐⭐</td>
+<td>热阻模型/散热设计/功率循环</td>
+</tr>
+<tr>
+<td>101</td>
+<td>EMC 与 PCB</td>
+<td>⭐⭐⭐</td>
+<td>传导辐射/功率回路 layout/安规</td>
+</tr>
+<tr>
+<td>102</td>
+<td>多电平变换器</td>
+<td>⭐⭐⭐⭐</td>
+<td>NPC/飞跨电容/CHB/MMC</td>
+</tr>
+<tr>
+<td>103</td>
+<td>新能源应用</td>
+<td>⭐⭐⭐</td>
+<td>光伏逆变/储能/风电/电动汽车</td>
+</tr>
+<tr>
+<td>104</td>
+<td>电机驱动</td>
+<td>⭐⭐⭐⭐</td>
+<td>V/f→FOC→DTC，PMSM/BLDC</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>详细索引 → <a href="../power-electronics/">power-electronics/README.md</a></p>
+</blockquote>
+<h3 id="_13">信号处理<a class="headerlink" href="#_13" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>主题</th>
+<th>难度</th>
+<th>核心内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>76</td>
+<td>滑动平均</td>
+<td>⭐</td>
+<td>窗口平均、递推实现、截止频率估计</td>
+</tr>
+<tr>
+<td>77</td>
+<td>指数加权平均</td>
+<td>⭐</td>
+<td>递推公式、α 含义、和滑动平均对比</td>
+</tr>
+<tr>
+<td>78</td>
+<td>峰值检测</td>
+<td>⭐⭐</td>
+<td>局部最大值、最小间距、信噪比影响</td>
+</tr>
+<tr>
+<td>79</td>
+<td>过零检测</td>
+<td>⭐</td>
+<td>正负穿越、迟滞区间、频率/相位测量</td>
+</tr>
+<tr>
+<td>80</td>
+<td>线性卷积</td>
+<td>⭐⭐</td>
+<td>定义、计算过程、与系统冲击响应的关系</td>
+</tr>
+<tr>
+<td>81</td>
+<td>自相关 / 互相关</td>
+<td>⭐⭐</td>
+<td>周期估计、时延估计、模板匹配</td>
+</tr>
+<tr>
+<td>82</td>
+<td>傅里叶级数</td>
+<td>⭐⭐⭐</td>
+<td>周期信号的三角级数展开、频谱线</td>
+</tr>
+<tr>
+<td>83</td>
+<td>傅里叶变换（FT/DFT/FFT）</td>
+<td>⭐⭐⭐</td>
+<td>频谱分析、频率分辨率、栅栏效应、FFT 蝶形算法</td>
+</tr>
+<tr>
+<td>84</td>
+<td>短时傅里叶变换（STFT）</td>
+<td>⭐⭐⭐</td>
+<td>加窗、时频分辨率权衡、语谱图</td>
+</tr>
+<tr>
+<td>85</td>
+<td>功率谱密度（PSD）</td>
+<td>⭐⭐</td>
+<td>Periodogram、Welch 法、主频/噪声识别</td>
+</tr>
+<tr>
+<td>86</td>
+<td>小波变换</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td>多分辨率分析、时频局部化、去噪/压缩应用</td>
+</tr>
+<tr>
+<td>87</td>
+<td>FIR 滤波器</td>
+<td>⭐⭐</td>
+<td>线性相位、窗函数法设计、阶数估计、实现结构</td>
+</tr>
+<tr>
+<td>88</td>
+<td>IIR 滤波器</td>
+<td>⭐⭐⭐</td>
+<td>双线性变换、Butterworth/Chebyshev 设计、稳定性、零极点</td>
+</tr>
+<tr>
+<td>89</td>
+<td>低通/高通/带通/带阻</td>
+<td>⭐⭐</td>
+<td>截止频率、过渡带、阻带衰减、滤波器选型</td>
+</tr>
+<tr>
+<td>90</td>
+<td>陷波器</td>
+<td>⭐⭐</td>
+<td>工频 50Hz 去除、Q 值、带宽控制</td>
+</tr>
+<tr>
+<td>91</td>
+<td>采样定理</td>
+<td>⭐⭐</td>
+<td>Nyquist 频率、混叠、抗混叠滤波器</td>
+</tr>
+<tr>
+<td>92</td>
+<td>信号重建</td>
+<td>⭐⭐⭐</td>
+<td>零阶保持、sinc 插值、DAC 原理</td>
+</tr>
+<tr>
+<td>93</td>
+<td>LMS 自适应滤波</td>
+<td>⭐⭐⭐⭐</td>
+<td>梯度下降、收敛步长、噪声抵消/回声消除</td>
+</tr>
+<tr>
+<td>94</td>
+<td>RLS 自适应滤波</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td>递推最小二乘、收敛速度 vs 计算量、与 LMS 对比</td>
+</tr>
+<tr>
+<td>95</td>
+<td>锁相环（PLL）</td>
+<td>⭐⭐⭐</td>
+<td>鉴相/环路滤波/压控振荡器、锁定过程、数字 PLL</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_14">控制理论<a class="headerlink" href="#_14" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>主题</th>
+<th>难度</th>
+<th>核心内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>96</td>
+<td>PID 控制</td>
+<td>⭐⭐</td>
+<td>P/I/D 各自作用、调参方法（Ziegler-Nichols）、积分饱和、抗积分饱和</td>
+</tr>
+<tr>
+<td>97</td>
+<td>前馈控制</td>
+<td>⭐⭐</td>
+<td>模型前馈、与 PID 配合、扰动抑制</td>
+</tr>
+<tr>
+<td>98</td>
+<td>串级控制</td>
+<td>⭐⭐⭐</td>
+<td>内环/外环、响应速度分离、抗扰动</td>
+</tr>
+<tr>
+<td>99</td>
+<td>Smith 预估器</td>
+<td>⭐⭐⭐</td>
+<td>大延迟系统、预估模型、补偿原理</td>
+</tr>
+<tr>
+<td>100</td>
+<td>根轨迹法</td>
+<td>⭐⭐⭐</td>
+<td>闭环极点随增益变化轨迹、稳定性判断</td>
+</tr>
+<tr>
+<td>101</td>
+<td>Bode 图与 Nyquist 判据</td>
+<td>⭐⭐⭐</td>
+<td>幅频/相频特性、增益裕度/相位裕度、稳定性</td>
+</tr>
+<tr>
+<td>102</td>
+<td>状态空间表示</td>
+<td>⭐⭐⭐</td>
+<td>状态方程/输出方程、能控性/能观性、坐标变换</td>
+</tr>
+<tr>
+<td>103</td>
+<td>极点配置</td>
+<td>⭐⭐⭐</td>
+<td>全状态反馈、期望极点选择、和 PID 的关系</td>
+</tr>
+<tr>
+<td>104</td>
+<td>观测器设计</td>
+<td>⭐⭐⭐⭐</td>
+<td>Luenberger 观测器、降阶观测器、分离原理</td>
+</tr>
+<tr>
+<td>105</td>
+<td>LQR</td>
+<td>⭐⭐⭐⭐</td>
+<td>二次型性能指标、Riccati 方程、Q/R 矩阵调参</td>
+</tr>
+<tr>
+<td>106</td>
+<td>LQG</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td>LQR + 卡尔曼滤波器、确定性等价原理</td>
+</tr>
+<tr>
+<td>107</td>
+<td>卡尔曼滤波</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td>预测/更新、协方差传递、传感器融合、扩展卡尔曼（EKF）</td>
+</tr>
+<tr>
+<td>108</td>
+<td>MPC</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td>滚动时域优化、约束处理、和 LQR 的对比</td>
+</tr>
+<tr>
+<td>109</td>
+<td>增益调度</td>
+<td>⭐⭐⭐</td>
+<td>多工作点 PID 参数切换、平滑过渡</td>
+</tr>
+<tr>
+<td>110</td>
+<td>滑模控制</td>
+<td>⭐⭐⭐⭐</td>
+<td>滑模面、趋近律、抖振抑制</td>
+</tr>
+<tr>
+<td>111</td>
+<td>自适应控制</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td>MRAC / 自校正、参数估计、稳定性证明</td>
+</tr>
+<tr>
+<td>112</td>
+<td>非线性系统</td>
+<td>⭐⭐⭐⭐</td>
+<td>相平面、Lyapunov 稳定性、描述函数</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_15">硬件工程<a class="headerlink" href="#_15" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>主题</th>
+<th>难度</th>
+<th>核心内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>113</td>
+<td>电子元器件与选型</td>
+<td>⭐⭐</td>
+<td>电阻/电容/电感/MOSFET/LDO/晶振/连接器特性与选型</td>
+</tr>
+<tr>
+<td>114</td>
+<td>原理图设计</td>
+<td>⭐⭐</td>
+<td>层次化设计、电源树、ERC、BOM 管理</td>
+</tr>
+<tr>
+<td>115</td>
+<td>PCB 结构与叠层</td>
+<td>⭐⭐⭐</td>
+<td>2~8 层板/阻抗控制/过孔类型/表面处理</td>
+</tr>
+<tr>
+<td>116</td>
+<td>PCB 布局设计</td>
+<td>⭐⭐⭐</td>
+<td>功能分区/BGA扇出/散热/去耦放置</td>
+</tr>
+<tr>
+<td>117</td>
+<td>PCB 布线设计</td>
+<td>⭐⭐⭐</td>
+<td>差分对/等长/蛇形线/3W 规则/回流路径</td>
+</tr>
+<tr>
+<td>118</td>
+<td>高速信号设计</td>
+<td>⭐⭐⭐⭐</td>
+<td>传输线/端接/DDR4/PCIe/USB3/MIPI</td>
+</tr>
+<tr>
+<td>119</td>
+<td>信号完整性 SI</td>
+<td>⭐⭐⭐⭐</td>
+<td>反射/串扰/抖动/眼图/IBIS/S参数</td>
+</tr>
+<tr>
+<td>120</td>
+<td>电源完整性 PI</td>
+<td>⭐⭐⭐⭐</td>
+<td>PDN/去耦网络/目标阻抗/上电时序</td>
+</tr>
+<tr>
+<td>121</td>
+<td>EMC 设计与整改</td>
+<td>⭐⭐⭐⭐</td>
+<td>传导辐射/共模差模/接地/屏蔽/整改</td>
+</tr>
+<tr>
+<td>122</td>
+<td>DFM 可制造性</td>
+<td>⭐⭐⭐</td>
+<td>工艺约束/拼版/测试点/铜皮平衡</td>
+</tr>
+<tr>
+<td>123</td>
+<td>硬件测试与调试</td>
+<td>⭐⭐⭐</td>
+<td>示波器/逻辑分析仪/频谱仪/上电流程</td>
+</tr>
+<tr>
+<td>124</td>
+<td>PCB 制造工艺</td>
+<td>⭐⭐</td>
+<td>蚀刻/电镀/压合/SMT/回流焊</td>
+</tr>
+<tr>
+<td>125</td>
+<td>EDA 工具实战</td>
+<td>⭐⭐</td>
+<td>立创EDA/KiCad/Altium/Cadence</td>
+</tr>
+<tr>
+<td>126</td>
+<td>可靠性设计</td>
+<td>⭐⭐⭐⭐</td>
+<td>降额/热设计/ESD/浪涌/FMEA/HALT</td>
+</tr>
+<tr>
+<td>127</td>
+<td>硬件项目全流程</td>
+<td>⭐⭐⭐</td>
+<td>需求→方案→设计→打样→调试→认证→量产</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>详细索引 → <a href="../hardware-engineering/">hardware-engineering/README.md</a></p>
+</blockquote>
+<h3 id="fpga">FPGA / 硬件<a class="headerlink" href="#fpga" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>主题</th>
+<th>难度</th>
+<th>核心内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>113</td>
+<td>Verilog 进阶</td>
+<td>⭐⭐⭐</td>
+<td>可综合语法、状态机编码、FIFO 设计（同步/异步）、跨时钟域</td>
+</tr>
+<tr>
+<td>114</td>
+<td>SystemVerilog</td>
+<td>⭐⭐⭐</td>
+<td>interface、assertion、随机化、封装/继承</td>
+</tr>
+<tr>
+<td>115</td>
+<td>FPGA 时序收敛</td>
+<td>⭐⭐⭐⭐</td>
+<td>建立/保持时间、约束（SDC）、关键路径优化、流水线插入</td>
+</tr>
+<tr>
+<td>116</td>
+<td>FPGA 资源优化</td>
+<td>⭐⭐⭐⭐</td>
+<td>LUT/FF/BRAM/DSP 的利用权衡、资源共享、速度-面积互换</td>
+</tr>
+<tr>
+<td>117</td>
+<td>图像处理 Pipeline</td>
+<td>⭐⭐⭐⭐</td>
+<td>Line Buffer、卷积流水线、多核并行、时序对齐</td>
+</tr>
+<tr>
+<td>118</td>
+<td>ISP（图像信号处理）</td>
+<td>⭐⭐⭐⭐</td>
+<td>Bayer 到 RGB、去马赛克、白平衡、降噪、HDR</td>
+</tr>
+<tr>
+<td>119</td>
+<td>HLS（高层次综合）</td>
+<td>⭐⭐⭐</td>
+<td>Vivado HLS / Vitis HLS、C→RTL、pragma 优化、与手写 RTL 对比</td>
+</tr>
+<tr>
+<td>120</td>
+<td>SPI / I2C / UART 驱动</td>
+<td>⭐⭐</td>
+<td>协议时序、FPGA 实现、Master/Slave 模式、多设备</td>
+</tr>
+<tr>
+<td>121</td>
+<td>AXI 总线</td>
+<td>⭐⭐⭐</td>
+<td>AXI4 / AXI-Stream / AXI-Lite、握手、突发传输</td>
+</tr>
+<tr>
+<td>122</td>
+<td>DMA</td>
+<td>⭐⭐⭐</td>
+<td>描述符环形缓冲、中断、批量数据传输</td>
+</tr>
+<tr>
+<td>123</td>
+<td>软核处理器</td>
+<td>⭐⭐⭐⭐</td>
+<td>MicroBlaze / RISC-V SoC、总线互联、外设集成</td>
+</tr>
+<tr>
+<td>124</td>
+<td>硬件加速器设计</td>
+<td>⭐⭐⭐⭐</td>
+<td>算法→架构映射、并行度分析、性能/资源建模</td>
+</tr>
+<tr>
+<td>125</td>
+<td>静态时序分析（STA）</td>
+<td>⭐⭐⭐⭐</td>
+<td>Setup/Hold 检查、时钟抖动、片上变异、时序报告解读</td>
+</tr>
+<tr>
+<td>126</td>
+<td>功耗优化</td>
+<td>⭐⭐⭐</td>
+<td>时钟门控、操作数隔离、电压/频率调节</td>
+</tr>
+<tr>
+<td>127</td>
+<td>验证方法学</td>
+<td>⭐⭐⭐⭐</td>
+<td>UVM、覆盖率驱动验证、形式化验证简介</td>
+</tr>
+</tbody>
+</table>
+<h3 id="_16">嵌入式<a class="headerlink" href="#_16" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>主题</th>
+<th>难度</th>
+<th>核心内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>128</td>
+<td>RTOS 概念</td>
+<td>⭐⭐⭐</td>
+<td>任务/调度/同步/中断管理、FreeRTOS / Zephyr / RT-Thread 对比</td>
+</tr>
+<tr>
+<td>129</td>
+<td>外设驱动框架</td>
+<td>⭐⭐⭐</td>
+<td>SPI/I2C/UART 的驱动层封装、DMA 集成、中断下半部</td>
+</tr>
+<tr>
+<td>130</td>
+<td>设备树</td>
+<td>⭐⭐⭐</td>
+<td>DTS/DTC、地址映射、中断绑定、设备枚举</td>
+</tr>
+<tr>
+<td>131</td>
+<td>U-Boot / Bootloader</td>
+<td>⭐⭐⭐</td>
+<td>启动流程、内核加载、设备树传递</td>
+</tr>
+<tr>
+<td>132</td>
+<td>Linux 驱动开发</td>
+<td>⭐⭐⭐⭐</td>
+<td>字符设备、platform 驱动、设备树匹配、ioctl</td>
+</tr>
+<tr>
+<td>133</td>
+<td>ARM 架构基础</td>
+<td>⭐⭐⭐</td>
+<td>异常级别、MMU、中断控制器（GIC）、指令集概览</td>
+</tr>
+<tr>
+<td>134</td>
+<td>低功耗设计</td>
+<td>⭐⭐⭐</td>
+<td>休眠/唤醒、动态电压频率调整、时钟门控</td>
+</tr>
+<tr>
+<td>135</td>
+<td>硬件安全</td>
+<td>⭐⭐⭐</td>
+<td>安全启动、加密引擎、物理不可克隆函数、侧信道攻击</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="ai-agent">AI / Agent<a class="headerlink" href="#ai-agent" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>主题</th>
+<th>难度</th>
+<th>核心内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>136</td>
+<td>Agent 核心循环</td>
+<td>⭐⭐</td>
+<td>ReAct / Plan-Execute / Reason-Act，LLM 调用的 Agent 化</td>
+</tr>
+<tr>
+<td>137</td>
+<td>工具系统设计</td>
+<td>⭐⭐</td>
+<td>Tool schema、错误处理、注册表、权限分级</td>
+</tr>
+<tr>
+<td>138</td>
+<td>上下文工程</td>
+<td>⭐⭐⭐</td>
+<td>System Prompt 设计、窗口管理、动态组装、压缩、失败模式</td>
+</tr>
+<tr>
+<td>139</td>
+<td>记忆系统</td>
+<td>⭐⭐⭐</td>
+<td>短期/长期/工作记忆、RAG、向量库、摘要策略</td>
+</tr>
+<tr>
+<td>140</td>
+<td>多 Agent 编排</td>
+<td>⭐⭐⭐⭐</td>
+<td>Orchestrator-Workers、顺序/并行/辩论、层级分解</td>
+</tr>
+<tr>
+<td>141</td>
+<td>MCP 协议</td>
+<td>⭐⭐⭐</td>
+<td>Agent-工具标准化连接，打破框架锁定</td>
+</tr>
+<tr>
+<td>142</td>
+<td>评估体系</td>
+<td>⭐⭐⭐⭐</td>
+<td>Eval dataset、自动化评分、回归测试、对抗测试</td>
+</tr>
+<tr>
+<td>143</td>
+<td>可观测性</td>
+<td>⭐⭐⭐</td>
+<td>Tracing、token 追踪、工具调用链路、成本监控</td>
+</tr>
+<tr>
+<td>144</td>
+<td>生产落地</td>
+<td>⭐⭐⭐⭐</td>
+<td>沙箱安全、Human-in-the-loop、错误恢复、部署架构</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>详细索引 → <a href="../agent-engineering/">agent-engineering/README.md</a></p>
+</blockquote>
+<hr />
+<h2 id="_17">融合参考（不是必学，是"都会了之后能做什么"）<a class="headerlink" href="#_17" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>硬件侧</th>
+<th>通道</th>
+<th>软件侧</th>
+<th>体现了什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FPGA 传感器采集</td>
+<td>USB 串口</td>
+<td>Python 后端 + WebSocket + Chart.js</td>
+<td>数据从物理世界到浏览器</td>
+</tr>
+<tr>
+<td>FPGA 图像卷积</td>
+<td>TCP 网络</td>
+<td>FastAPI + Canvas 展示</td>
+<td>硬件加速结果在 Web 可视化</td>
+</tr>
+<tr>
+<td>嵌入式 + RTOS</td>
+<td>MQTT</td>
+<td>云服务器 + Grafana 面板</td>
+<td>IoT 全链路采集展示</td>
+</tr>
+<tr>
+<td>FPGA PID 控制</td>
+<td>串口协议</td>
+<td>Web 调参界面 + 实时曲线</td>
+<td>控制系统的远程交互</td>
+</tr>
+<tr>
+<td>摄像头 + ISP</td>
+<td>AXI + DDR</td>
+<td>后端存储 + 前端回放</td>
+<td>视频通路全链路</td>
+</tr>
+<tr>
+<td>多传感器</td>
+<td>消息队列</td>
+<td>后端聚合 + 告警推送</td>
+<td>数据的处理与响应</td>
+</tr>
+</tbody>
+</table>
+<p>等单个都会了，想整合的时候回来看这个表。</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="" target="_blank" rel="noopener" title="" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.sections", "navigation.indexes", "search.highlight", "search.suggest", "content.code.copy"], "search": "../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.79ae519e.min.js"></script>
+      
+    
+  </body>
+</html>
