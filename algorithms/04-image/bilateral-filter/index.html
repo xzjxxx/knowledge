@@ -11,28 +11,28 @@
       
       
       
-        <link rel="prev" href="../">
+        <link rel="prev" href="../image-processing-guide/">
       
       
-        <link rel="next" href="pid/">
+        <link rel="next" href="../../05-numerical/numerical-methods-guide/">
       
       
         
       
       
-      <link rel="icon" href="../../assets/images/favicon.png">
+      <link rel="icon" href="../../../assets/images/favicon.png">
       <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.6">
     
     
       
-        <title>控制理论 - 学习知识库</title>
+        <title>双边滤波 - 学习知识库</title>
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.484c7ddc.min.css">
+      <link rel="stylesheet" href="../../../assets/stylesheets/main.484c7ddc.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../../assets/stylesheets/palette.ab4e12ef.min.css">
       
       
 
@@ -51,7 +51,7 @@
       
     
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -74,7 +74,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#_1" class="md-skip">
+        <a href="#bilateral-filter" class="md-skip">
           跳转至
         </a>
       
@@ -88,7 +88,7 @@
 
 <header class="md-header" data-md-component="header">
   <nav class="md-header__inner md-grid" aria-label="页眉">
-    <a href="../.." title="学习知识库" class="md-header__button md-logo" aria-label="学习知识库" data-md-component="logo">
+    <a href="../../.." title="学习知识库" class="md-header__button md-logo" aria-label="学习知识库" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -108,7 +108,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              控制理论
+              双边滤波
             
           </span>
         </div>
@@ -183,7 +183,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../.." class="md-tabs__link">
+      <a href="../../.." class="md-tabs__link">
         
   
   
@@ -202,7 +202,7 @@
   
   
     <li class="md-tabs__item">
-      <a href="../../fullstack-roadmap/" class="md-tabs__link">
+      <a href="../../../fullstack-roadmap/" class="md-tabs__link">
         
   
   
@@ -225,7 +225,7 @@
     
     
       <li class="md-tabs__item md-tabs__item--active">
-        <a href="../" class="md-tabs__link">
+        <a href="../../" class="md-tabs__link">
           
   
   
@@ -247,7 +247,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../analog-electronics/" class="md-tabs__link">
+        <a href="../../../analog-electronics/" class="md-tabs__link">
           
   
   
@@ -269,7 +269,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../power-electronics/" class="md-tabs__link">
+        <a href="../../../power-electronics/" class="md-tabs__link">
           
   
   
@@ -291,7 +291,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../hardware-engineering/" class="md-tabs__link">
+        <a href="../../../hardware-engineering/" class="md-tabs__link">
           
   
   
@@ -313,7 +313,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../fpga/" class="md-tabs__link">
+        <a href="../../../fpga/" class="md-tabs__link">
           
   
   
@@ -335,7 +335,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../git/" class="md-tabs__link">
+        <a href="../../../git/" class="md-tabs__link">
           
   
   
@@ -357,7 +357,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../music/" class="md-tabs__link">
+        <a href="../../../music/" class="md-tabs__link">
           
   
   
@@ -379,7 +379,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../fitness/" class="md-tabs__link">
+        <a href="../../../fitness/" class="md-tabs__link">
           
   
   
@@ -401,7 +401,7 @@
     
     
       <li class="md-tabs__item">
-        <a href="../../agent-engineering/" class="md-tabs__link">
+        <a href="../../../agent-engineering/" class="md-tabs__link">
           
   
   
@@ -437,7 +437,7 @@
 
 <nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
   <label class="md-nav__title" for="__drawer">
-    <a href="../.." title="学习知识库" class="md-nav__button md-logo" aria-label="学习知识库" data-md-component="logo">
+    <a href="../../.." title="学习知识库" class="md-nav__button md-logo" aria-label="学习知识库" data-md-component="logo">
       
   
   <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
@@ -455,7 +455,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../.." class="md-nav__link">
+      <a href="../../.." class="md-nav__link">
         
   
   
@@ -482,7 +482,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../fullstack-roadmap/" class="md-nav__link">
+      <a href="../../../fullstack-roadmap/" class="md-nav__link">
         
   
   
@@ -553,7 +553,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../" class="md-nav__link ">
+            <a href="../../" class="md-nav__link ">
               
   
   
@@ -594,26 +594,17 @@
                 
   
   
-    
   
   
-  
-    <li class="md-nav__item md-nav__item--active">
-      
-      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
-      
-      
+    <li class="md-nav__item">
+      <a href="../../01-ds-algo/data-structures-guide/" class="md-nav__link">
         
-      
-      
-        <label class="md-nav__link md-nav__link--active" for="__toc">
-          
   
   
   <span class="md-ellipsis">
     
   
-    控制理论
+    数据结构与算法
   
 
     
@@ -621,10 +612,20 @@
   
   
 
-          <span class="md-nav__icon md-icon"></span>
-        </label>
-      
-      <a href="./" class="md-nav__link md-nav__link--active">
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-control/control-theory-guide/" class="md-nav__link">
         
   
   
@@ -640,81 +641,6 @@
   
 
       </a>
-      
-        
-
-<nav class="md-nav md-nav--secondary" aria-label="目录">
-  
-  
-  
-    
-  
-  
-    <label class="md-nav__title" for="__toc">
-      <span class="md-nav__icon md-icon"></span>
-      目录
-    </label>
-    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
-      
-        <li class="md-nav__item">
-  <a href="#_2" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        经典控制（难度：⭐⭐ ~ ⭐⭐⭐）
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#_3" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        现代控制（难度：⭐⭐⭐ ~ ⭐⭐⭐⭐⭐）
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#_4" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        非线性控制（难度：⭐⭐⭐ ~ ⭐⭐⭐⭐⭐）
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#_5" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        最优与预测（难度：⭐⭐⭐⭐ ~ ⭐⭐⭐⭐⭐）
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#_6" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        推荐顺序
-      
-    </span>
-  </a>
-  
-</li>
-      
-    </ul>
-  
-</nav>
-      
     </li>
   
 
@@ -727,7 +653,7 @@
   
   
     <li class="md-nav__item">
-      <a href="pid/" class="md-nav__link">
+      <a href="../../02-control/pid/" class="md-nav__link">
         
   
   
@@ -755,63 +681,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../image/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    图像处理
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../image/bilateral-filter/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    双边滤波
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../signal/" class="md-nav__link">
+      <a href="../../03-signal/signal-processing-guide/" class="md-nav__link">
         
   
   
@@ -839,14 +709,14 @@
   
   
     <li class="md-nav__item">
-      <a href="../ds-algo/" class="md-nav__link">
+      <a href="../image-processing-guide/" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    数据结构
+    图像处理
   
 
     
@@ -864,10 +734,195 @@
                 
   
   
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    双边滤波
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    双边滤波
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      目录
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一句话
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_2" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        问题：为什么高斯滤波会糊边缘
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        双边滤波怎么解决的
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_4" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        数学表达
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_r" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        关掉 σ_r 就退化成高斯
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_5" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        直观图解
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        两个参数的作用
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        和同类算法的对比
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#guided-filter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        延伸：引导滤波 (Guided Filter)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        总结
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
   
   
     <li class="md-nav__item">
-      <a href="../numerical/" class="md-nav__link">
+      <a href="../../05-numerical/numerical-methods-guide/" class="md-nav__link">
         
   
   
@@ -895,7 +950,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../ml/" class="md-nav__link">
+      <a href="../../06-ml/machine-learning-guide/" class="md-nav__link">
         
   
   
@@ -985,7 +1040,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../analog-electronics/" class="md-nav__link ">
+            <a href="../../../analog-electronics/" class="md-nav__link ">
               
   
   
@@ -1029,7 +1084,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../analog-electronics/01-pn-junction/" class="md-nav__link">
+      <a href="../../../analog-electronics/01-pn-junction/" class="md-nav__link">
         
   
   
@@ -1057,7 +1112,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../analog-electronics/01-pn-junction/semiconductor-basics/" class="md-nav__link">
+      <a href="../../../analog-electronics/01-pn-junction/semiconductor-basics/" class="md-nav__link">
         
   
   
@@ -1085,7 +1140,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../analog-electronics/02-diode-applications/" class="md-nav__link">
+      <a href="../../../analog-electronics/02-diode-applications/" class="md-nav__link">
         
   
   
@@ -1113,7 +1168,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../analog-electronics/03-bjt-amplifier/" class="md-nav__link">
+      <a href="../../../analog-electronics/03-bjt-amplifier/" class="md-nav__link">
         
   
   
@@ -1141,7 +1196,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../analog-electronics/04-fet-amplifier/" class="md-nav__link">
+      <a href="../../../analog-electronics/04-fet-amplifier/" class="md-nav__link">
         
   
   
@@ -1169,7 +1224,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../analog-electronics/05-frequency-response/" class="md-nav__link">
+      <a href="../../../analog-electronics/05-frequency-response/" class="md-nav__link">
         
   
   
@@ -1197,7 +1252,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../analog-electronics/06-diff-and-multistage/" class="md-nav__link">
+      <a href="../../../analog-electronics/06-diff-and-multistage/" class="md-nav__link">
         
   
   
@@ -1225,7 +1280,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../analog-electronics/07-negative-feedback/" class="md-nav__link">
+      <a href="../../../analog-electronics/07-negative-feedback/" class="md-nav__link">
         
   
   
@@ -1253,7 +1308,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../analog-electronics/08-power-amps/" class="md-nav__link">
+      <a href="../../../analog-electronics/08-power-amps/" class="md-nav__link">
         
   
   
@@ -1281,7 +1336,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../analog-electronics/09-opamp-internals/" class="md-nav__link">
+      <a href="../../../analog-electronics/09-opamp-internals/" class="md-nav__link">
         
   
   
@@ -1309,7 +1364,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../analog-electronics/10-opamp-linear/" class="md-nav__link">
+      <a href="../../../analog-electronics/10-opamp-linear/" class="md-nav__link">
         
   
   
@@ -1337,7 +1392,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../analog-electronics/11-opamp-nonlinear/" class="md-nav__link">
+      <a href="../../../analog-electronics/11-opamp-nonlinear/" class="md-nav__link">
         
   
   
@@ -1365,7 +1420,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../analog-electronics/12-dc-power-supply/" class="md-nav__link">
+      <a href="../../../analog-electronics/12-dc-power-supply/" class="md-nav__link">
         
   
   
@@ -1393,7 +1448,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../analog-electronics/13-analog-ic-design/" class="md-nav__link">
+      <a href="../../../analog-electronics/13-analog-ic-design/" class="md-nav__link">
         
   
   
@@ -1421,7 +1476,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../analog-electronics/14-rf-circuits/" class="md-nav__link">
+      <a href="../../../analog-electronics/14-rf-circuits/" class="md-nav__link">
         
   
   
@@ -1449,7 +1504,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../analog-electronics/15-mixed-signal/" class="md-nav__link">
+      <a href="../../../analog-electronics/15-mixed-signal/" class="md-nav__link">
         
   
   
@@ -1537,7 +1592,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../power-electronics/" class="md-nav__link ">
+            <a href="../../../power-electronics/" class="md-nav__link ">
               
   
   
@@ -1581,7 +1636,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../power-electronics/01-power-devices/" class="md-nav__link">
+      <a href="../../../power-electronics/01-power-devices/" class="md-nav__link">
         
   
   
@@ -1609,7 +1664,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../power-electronics/02-dcdc-non-isolated/" class="md-nav__link">
+      <a href="../../../power-electronics/02-dcdc-non-isolated/" class="md-nav__link">
         
   
   
@@ -1637,7 +1692,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../power-electronics/03-dcdc-isolated/" class="md-nav__link">
+      <a href="../../../power-electronics/03-dcdc-isolated/" class="md-nav__link">
         
   
   
@@ -1665,7 +1720,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../power-electronics/04-acdc-rectifiers/" class="md-nav__link">
+      <a href="../../../power-electronics/04-acdc-rectifiers/" class="md-nav__link">
         
   
   
@@ -1693,7 +1748,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../power-electronics/05-dcac-inverters/" class="md-nav__link">
+      <a href="../../../power-electronics/05-dcac-inverters/" class="md-nav__link">
         
   
   
@@ -1721,7 +1776,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../power-electronics/06-acac-converters/" class="md-nav__link">
+      <a href="../../../power-electronics/06-acac-converters/" class="md-nav__link">
         
   
   
@@ -1749,7 +1804,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../power-electronics/07-pwm-modulation/" class="md-nav__link">
+      <a href="../../../power-electronics/07-pwm-modulation/" class="md-nav__link">
         
   
   
@@ -1777,7 +1832,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../power-electronics/08-resonant-soft-switching/" class="md-nav__link">
+      <a href="../../../power-electronics/08-resonant-soft-switching/" class="md-nav__link">
         
   
   
@@ -1805,7 +1860,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../power-electronics/09-magnetics/" class="md-nav__link">
+      <a href="../../../power-electronics/09-magnetics/" class="md-nav__link">
         
   
   
@@ -1833,7 +1888,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../power-electronics/10-modeling-control/" class="md-nav__link">
+      <a href="../../../power-electronics/10-modeling-control/" class="md-nav__link">
         
   
   
@@ -1861,7 +1916,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../power-electronics/11-thermal-reliability/" class="md-nav__link">
+      <a href="../../../power-electronics/11-thermal-reliability/" class="md-nav__link">
         
   
   
@@ -1889,7 +1944,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../power-electronics/12-emc-pcb/" class="md-nav__link">
+      <a href="../../../power-electronics/12-emc-pcb/" class="md-nav__link">
         
   
   
@@ -1917,7 +1972,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../power-electronics/13-multilevel/" class="md-nav__link">
+      <a href="../../../power-electronics/13-multilevel/" class="md-nav__link">
         
   
   
@@ -1945,7 +2000,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../power-electronics/14-renewable-energy/" class="md-nav__link">
+      <a href="../../../power-electronics/14-renewable-energy/" class="md-nav__link">
         
   
   
@@ -1973,7 +2028,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../power-electronics/15-motor-drives/" class="md-nav__link">
+      <a href="../../../power-electronics/15-motor-drives/" class="md-nav__link">
         
   
   
@@ -2061,7 +2116,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../hardware-engineering/" class="md-nav__link ">
+            <a href="../../../hardware-engineering/" class="md-nav__link ">
               
   
   
@@ -2105,7 +2160,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../hardware-engineering/01-components/" class="md-nav__link">
+      <a href="../../../hardware-engineering/01-components/" class="md-nav__link">
         
   
   
@@ -2133,7 +2188,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../hardware-engineering/02-schematic/" class="md-nav__link">
+      <a href="../../../hardware-engineering/02-schematic/" class="md-nav__link">
         
   
   
@@ -2161,7 +2216,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../hardware-engineering/03-pcb-stackup/" class="md-nav__link">
+      <a href="../../../hardware-engineering/03-pcb-stackup/" class="md-nav__link">
         
   
   
@@ -2189,7 +2244,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../hardware-engineering/04-placement/" class="md-nav__link">
+      <a href="../../../hardware-engineering/04-placement/" class="md-nav__link">
         
   
   
@@ -2217,7 +2272,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../hardware-engineering/05-routing/" class="md-nav__link">
+      <a href="../../../hardware-engineering/05-routing/" class="md-nav__link">
         
   
   
@@ -2245,7 +2300,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../hardware-engineering/06-high-speed/" class="md-nav__link">
+      <a href="../../../hardware-engineering/06-high-speed/" class="md-nav__link">
         
   
   
@@ -2273,7 +2328,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../hardware-engineering/07-signal-integrity/" class="md-nav__link">
+      <a href="../../../hardware-engineering/07-signal-integrity/" class="md-nav__link">
         
   
   
@@ -2301,7 +2356,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../hardware-engineering/08-power-integrity/" class="md-nav__link">
+      <a href="../../../hardware-engineering/08-power-integrity/" class="md-nav__link">
         
   
   
@@ -2329,7 +2384,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../hardware-engineering/09-emc/" class="md-nav__link">
+      <a href="../../../hardware-engineering/09-emc/" class="md-nav__link">
         
   
   
@@ -2357,7 +2412,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../hardware-engineering/10-dfm/" class="md-nav__link">
+      <a href="../../../hardware-engineering/10-dfm/" class="md-nav__link">
         
   
   
@@ -2385,7 +2440,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../hardware-engineering/11-testing/" class="md-nav__link">
+      <a href="../../../hardware-engineering/11-testing/" class="md-nav__link">
         
   
   
@@ -2413,7 +2468,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../hardware-engineering/12-manufacturing/" class="md-nav__link">
+      <a href="../../../hardware-engineering/12-manufacturing/" class="md-nav__link">
         
   
   
@@ -2441,7 +2496,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../hardware-engineering/13-eda-tools/" class="md-nav__link">
+      <a href="../../../hardware-engineering/13-eda-tools/" class="md-nav__link">
         
   
   
@@ -2469,7 +2524,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../hardware-engineering/14-reliability/" class="md-nav__link">
+      <a href="../../../hardware-engineering/14-reliability/" class="md-nav__link">
         
   
   
@@ -2497,7 +2552,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../hardware-engineering/15-project-workflow/" class="md-nav__link">
+      <a href="../../../hardware-engineering/15-project-workflow/" class="md-nav__link">
         
   
   
@@ -2585,7 +2640,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../fpga/" class="md-nav__link ">
+            <a href="../../../fpga/" class="md-nav__link ">
               
   
   
@@ -2629,7 +2684,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../fpga/01-digital-logic/" class="md-nav__link">
+      <a href="../../../fpga/01-digital-logic/" class="md-nav__link">
         
   
   
@@ -2657,7 +2712,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../fpga/02-verilog/" class="md-nav__link">
+      <a href="../../../fpga/02-verilog/" class="md-nav__link">
         
   
   
@@ -2685,7 +2740,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../fpga/03-fpga-architecture/" class="md-nav__link">
+      <a href="../../../fpga/03-fpga-architecture/" class="md-nav__link">
         
   
   
@@ -2713,7 +2768,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../fpga/04-vivado-flow/" class="md-nav__link">
+      <a href="../../../fpga/04-vivado-flow/" class="md-nav__link">
         
   
   
@@ -2741,7 +2796,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../fpga/05-comb-sequential/" class="md-nav__link">
+      <a href="../../../fpga/05-comb-sequential/" class="md-nav__link">
         
   
   
@@ -2769,7 +2824,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../fpga/06-fsm/" class="md-nav__link">
+      <a href="../../../fpga/06-fsm/" class="md-nav__link">
         
   
   
@@ -2797,7 +2852,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../fpga/07-testbench/" class="md-nav__link">
+      <a href="../../../fpga/07-testbench/" class="md-nav__link">
         
   
   
@@ -2825,7 +2880,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../fpga/08-interfaces/" class="md-nav__link">
+      <a href="../../../fpga/08-interfaces/" class="md-nav__link">
         
   
   
@@ -2853,7 +2908,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../fpga/09-timing-basics/" class="md-nav__link">
+      <a href="../../../fpga/09-timing-basics/" class="md-nav__link">
         
   
   
@@ -2881,7 +2936,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../fpga/10-timing-closure/" class="md-nav__link">
+      <a href="../../../fpga/10-timing-closure/" class="md-nav__link">
         
   
   
@@ -2909,7 +2964,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../fpga/11-sta/" class="md-nav__link">
+      <a href="../../../fpga/11-sta/" class="md-nav__link">
         
   
   
@@ -2937,7 +2992,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../fpga/12-advanced-interfaces/" class="md-nav__link">
+      <a href="../../../fpga/12-advanced-interfaces/" class="md-nav__link">
         
   
   
@@ -2965,7 +3020,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../fpga/13-dsp-image/" class="md-nav__link">
+      <a href="../../../fpga/13-dsp-image/" class="md-nav__link">
         
   
   
@@ -2993,7 +3048,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../fpga/14-hls/" class="md-nav__link">
+      <a href="../../../fpga/14-hls/" class="md-nav__link">
         
   
   
@@ -3021,7 +3076,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../fpga/15-soc/" class="md-nav__link">
+      <a href="../../../fpga/15-soc/" class="md-nav__link">
         
   
   
@@ -3111,7 +3166,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../git/" class="md-nav__link ">
+            <a href="../../../git/" class="md-nav__link ">
               
   
   
@@ -3155,7 +3210,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../git/01-three-areas-and-basics/" class="md-nav__link">
+      <a href="../../../git/01-three-areas-and-basics/" class="md-nav__link">
         
   
   
@@ -3183,7 +3238,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../git/02-branch-and-merge/" class="md-nav__link">
+      <a href="../../../git/02-branch-and-merge/" class="md-nav__link">
         
   
   
@@ -3211,7 +3266,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../git/03-remote-collaboration/" class="md-nav__link">
+      <a href="../../../git/03-remote-collaboration/" class="md-nav__link">
         
   
   
@@ -3239,7 +3294,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../git/04-undo-and-reset/" class="md-nav__link">
+      <a href="../../../git/04-undo-and-reset/" class="md-nav__link">
         
   
   
@@ -3267,7 +3322,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../git/05-rebase/" class="md-nav__link">
+      <a href="../../../git/05-rebase/" class="md-nav__link">
         
   
   
@@ -3295,7 +3350,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../git/06-stash-cherry-pick-tag/" class="md-nav__link">
+      <a href="../../../git/06-stash-cherry-pick-tag/" class="md-nav__link">
         
   
   
@@ -3323,7 +3378,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../git/07-reflog/" class="md-nav__link">
+      <a href="../../../git/07-reflog/" class="md-nav__link">
         
   
   
@@ -3351,7 +3406,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../git/08-workflow-strategies/" class="md-nav__link">
+      <a href="../../../git/08-workflow-strategies/" class="md-nav__link">
         
   
   
@@ -3379,7 +3434,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../git/09-submodule/" class="md-nav__link">
+      <a href="../../../git/09-submodule/" class="md-nav__link">
         
   
   
@@ -3407,7 +3462,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../git/10-bisect/" class="md-nav__link">
+      <a href="../../../git/10-bisect/" class="md-nav__link">
         
   
   
@@ -3435,7 +3490,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../git/11-hooks/" class="md-nav__link">
+      <a href="../../../git/11-hooks/" class="md-nav__link">
         
   
   
@@ -3463,7 +3518,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../git/12-internals/" class="md-nav__link">
+      <a href="../../../git/12-internals/" class="md-nav__link">
         
   
   
@@ -3491,7 +3546,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../git/13-performance-and-scale/" class="md-nav__link">
+      <a href="../../../git/13-performance-and-scale/" class="md-nav__link">
         
   
   
@@ -3519,7 +3574,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../git/14-security/" class="md-nav__link">
+      <a href="../../../git/14-security/" class="md-nav__link">
         
   
   
@@ -3547,7 +3602,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../git/15-toolchain/" class="md-nav__link">
+      <a href="../../../git/15-toolchain/" class="md-nav__link">
         
   
   
@@ -3575,7 +3630,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../git/16-deployment-workflow/" class="md-nav__link">
+      <a href="../../../git/16-deployment-workflow/" class="md-nav__link">
         
   
   
@@ -3653,7 +3708,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../music/" class="md-nav__link ">
+            <a href="../../../music/" class="md-nav__link ">
               
   
   
@@ -3697,7 +3752,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../music/01-breathing/" class="md-nav__link">
+      <a href="../../../music/01-breathing/" class="md-nav__link">
         
   
   
@@ -3725,7 +3780,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../music/02-vocal-registers/" class="md-nav__link">
+      <a href="../../../music/02-vocal-registers/" class="md-nav__link">
         
   
   
@@ -3753,7 +3808,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../music/03-resonance/" class="md-nav__link">
+      <a href="../../../music/03-resonance/" class="md-nav__link">
         
   
   
@@ -3781,7 +3836,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../music/04-passaggio/" class="md-nav__link">
+      <a href="../../../music/04-passaggio/" class="md-nav__link">
         
   
   
@@ -3809,7 +3864,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../music/05-vocal-techniques/" class="md-nav__link">
+      <a href="../../../music/05-vocal-techniques/" class="md-nav__link">
         
   
   
@@ -3837,7 +3892,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../music/06-ear-training/" class="md-nav__link">
+      <a href="../../../music/06-ear-training/" class="md-nav__link">
         
   
   
@@ -3865,7 +3920,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../music/07-song-practice/" class="md-nav__link">
+      <a href="../../../music/07-song-practice/" class="md-nav__link">
         
   
   
@@ -3893,7 +3948,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../music/08-music-theory/" class="md-nav__link">
+      <a href="../../../music/08-music-theory/" class="md-nav__link">
         
   
   
@@ -3921,7 +3976,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../music/09-vocal-health/" class="md-nav__link">
+      <a href="../../../music/09-vocal-health/" class="md-nav__link">
         
   
   
@@ -3949,7 +4004,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../music/10-headphones/" class="md-nav__link">
+      <a href="../../../music/10-headphones/" class="md-nav__link">
         
   
   
@@ -4009,7 +4064,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../fitness/" class="md-nav__link ">
+            <a href="../../../fitness/" class="md-nav__link ">
               
   
   
@@ -4053,7 +4108,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../fitness/fitness-plan-fat-loss/" class="md-nav__link">
+      <a href="../../../fitness/fitness-plan-fat-loss/" class="md-nav__link">
         
   
   
@@ -4143,7 +4198,7 @@
         
           
           <div class="md-nav__link md-nav__container">
-            <a href="../../agent-engineering/" class="md-nav__link ">
+            <a href="../../../agent-engineering/" class="md-nav__link ">
               
   
   
@@ -4187,7 +4242,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../agent-engineering/01-agent-core/agent-core-loop/" class="md-nav__link">
+      <a href="../../../agent-engineering/01-agent-core/agent-core-loop/" class="md-nav__link">
         
   
   
@@ -4215,7 +4270,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../agent-engineering/02-tool-system/tool-system-design/" class="md-nav__link">
+      <a href="../../../agent-engineering/02-tool-system/tool-system-design/" class="md-nav__link">
         
   
   
@@ -4243,7 +4298,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../agent-engineering/03-context-engineering/" class="md-nav__link">
+      <a href="../../../agent-engineering/03-context-engineering/" class="md-nav__link">
         
   
   
@@ -4271,7 +4326,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../agent-engineering/03-context-engineering/system-prompt-design/" class="md-nav__link">
+      <a href="../../../agent-engineering/03-context-engineering/system-prompt-design/" class="md-nav__link">
         
   
   
@@ -4299,7 +4354,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../agent-engineering/03-context-engineering/context-window-management/" class="md-nav__link">
+      <a href="../../../agent-engineering/03-context-engineering/context-window-management/" class="md-nav__link">
         
   
   
@@ -4327,7 +4382,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../agent-engineering/03-context-engineering/dynamic-context-assembly/" class="md-nav__link">
+      <a href="../../../agent-engineering/03-context-engineering/dynamic-context-assembly/" class="md-nav__link">
         
   
   
@@ -4355,7 +4410,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../agent-engineering/03-context-engineering/context-compression/" class="md-nav__link">
+      <a href="../../../agent-engineering/03-context-engineering/context-compression/" class="md-nav__link">
         
   
   
@@ -4383,7 +4438,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../agent-engineering/03-context-engineering/tool-description-optimization/" class="md-nav__link">
+      <a href="../../../agent-engineering/03-context-engineering/tool-description-optimization/" class="md-nav__link">
         
   
   
@@ -4411,7 +4466,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../agent-engineering/03-context-engineering/context-failure-modes/" class="md-nav__link">
+      <a href="../../../agent-engineering/03-context-engineering/context-failure-modes/" class="md-nav__link">
         
   
   
@@ -4439,7 +4494,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../agent-engineering/04-memory/memory-systems/" class="md-nav__link">
+      <a href="../../../agent-engineering/04-memory/memory-systems/" class="md-nav__link">
         
   
   
@@ -4467,7 +4522,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../agent-engineering/05-multi-agent/multi-agent-orchestration/" class="md-nav__link">
+      <a href="../../../agent-engineering/05-multi-agent/multi-agent-orchestration/" class="md-nav__link">
         
   
   
@@ -4495,7 +4550,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../agent-engineering/06-mcp/mcp-protocol/" class="md-nav__link">
+      <a href="../../../agent-engineering/06-mcp/mcp-protocol/" class="md-nav__link">
         
   
   
@@ -4523,7 +4578,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../agent-engineering/07-evaluation/evaluation-system/" class="md-nav__link">
+      <a href="../../../agent-engineering/07-evaluation/evaluation-system/" class="md-nav__link">
         
   
   
@@ -4551,7 +4606,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../agent-engineering/08-observability/observability/" class="md-nav__link">
+      <a href="../../../agent-engineering/08-observability/observability/" class="md-nav__link">
         
   
   
@@ -4579,7 +4634,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../agent-engineering/09-production/production-deployment/" class="md-nav__link">
+      <a href="../../../agent-engineering/09-production/production-deployment/" class="md-nav__link">
         
   
   
@@ -4607,7 +4662,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../agent-engineering/10-frontiers/frontier-directions/" class="md-nav__link">
+      <a href="../../../agent-engineering/10-frontiers/frontier-directions/" class="md-nav__link">
         
   
   
@@ -4662,10 +4717,21 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        一句话
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        经典控制（难度：⭐⭐ ~ ⭐⭐⭐）
+        问题：为什么高斯滤波会糊边缘
       
     </span>
   </a>
@@ -4676,7 +4742,7 @@
   <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        现代控制（难度：⭐⭐⭐ ~ ⭐⭐⭐⭐⭐）
+        双边滤波怎么解决的
       
     </span>
   </a>
@@ -4687,7 +4753,18 @@
   <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        非线性控制（难度：⭐⭐⭐ ~ ⭐⭐⭐⭐⭐）
+        数学表达
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_r" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        关掉 σ_r 就退化成高斯
       
     </span>
   </a>
@@ -4698,7 +4775,7 @@
   <a href="#_5" class="md-nav__link">
     <span class="md-ellipsis">
       
-        最优与预测（难度：⭐⭐⭐⭐ ~ ⭐⭐⭐⭐⭐）
+        直观图解
       
     </span>
   </a>
@@ -4709,7 +4786,40 @@
   <a href="#_6" class="md-nav__link">
     <span class="md-ellipsis">
       
-        推荐顺序
+        两个参数的作用
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_7" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        和同类算法的对比
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#guided-filter" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        延伸：引导滤波 (Guided Filter)
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#_8" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        总结
       
     </span>
   </a>
@@ -4733,164 +4843,145 @@
 
 
 
-<h1 id="_1">控制算法<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
-<blockquote>
-<p>只关注原理，实现暂不做重点。从 PID 开始。</p>
-</blockquote>
-<h2 id="_2">经典控制（难度：⭐⭐ ~ ⭐⭐⭐）<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>#</th>
-<th>算法</th>
-<th>难度</th>
-<th>一句话核心</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>1</td>
-<td>PID 控制</td>
-<td>⭐⭐</td>
-<td>P 现在纠偏 + I 历史清算 + D 预见未来，工业控制 90% 场景够用</td>
-</tr>
-<tr>
-<td>2</td>
-<td>前馈控制</td>
-<td>⭐⭐</td>
-<td>不看反馈，直接根据输入预测输出，和 PID 配合使用</td>
-</tr>
-<tr>
-<td>3</td>
-<td>串级控制</td>
-<td>⭐⭐⭐</td>
-<td>两个 PID 嵌套，外环给内环下指令，抗扰动能力翻倍</td>
-</tr>
-<tr>
-<td>4</td>
-<td>Smith 预估器</td>
-<td>⭐⭐⭐</td>
-<td>解决大延迟系统的控制问题（化工、热力系统）</td>
-</tr>
-</tbody>
-</table>
-<h2 id="_3">现代控制（难度：⭐⭐⭐ ~ ⭐⭐⭐⭐⭐）<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>#</th>
-<th>算法</th>
-<th>难度</th>
-<th>一句话核心</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>5</td>
-<td>状态空间表示</td>
-<td>⭐⭐⭐</td>
-<td>用一阶微分方程组描述系统，比传递函数更能表达内部状态</td>
-</tr>
-<tr>
-<td>6</td>
-<td>能控性 &amp; 能观性</td>
-<td>⭐⭐⭐</td>
-<td>系统能不能被控制？内部状态能不能从输出推断？现代控制的基石概念</td>
-</tr>
-<tr>
-<td>7</td>
-<td>极点配置</td>
-<td>⭐⭐⭐</td>
-<td>把闭环系统的极点放到你想要的位置，决定响应速度和稳定性</td>
-</tr>
-<tr>
-<td>8</td>
-<td>LQR（线性二次调节）</td>
-<td>⭐⭐⭐⭐</td>
-<td>在"控制效果好"和"消耗能量少"之间找最优平衡</td>
-</tr>
-<tr>
-<td>9</td>
-<td>LQG（线性二次高斯）</td>
-<td>⭐⭐⭐⭐⭐</td>
-<td>LQR + 卡尔曼滤波器，处理带噪声的不完全观测系统</td>
-</tr>
-<tr>
-<td>10</td>
-<td>卡尔曼滤波</td>
-<td>⭐⭐⭐⭐⭐</td>
-<td>带噪声的测量 + 带误差的模型 → 最优状态估计，传感器融合的灵魂</td>
-</tr>
-</tbody>
-</table>
-<h2 id="_4">非线性控制（难度：⭐⭐⭐ ~ ⭐⭐⭐⭐⭐）<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>#</th>
-<th>算法</th>
-<th>难度</th>
-<th>一句话核心</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>11</td>
-<td>增益调度</td>
-<td>⭐⭐⭐</td>
-<td>不同工作点用不同 PID 参数，简单粗暴应对非线性</td>
-</tr>
-<tr>
-<td>12</td>
-<td>滑模控制</td>
-<td>⭐⭐⭐⭐</td>
-<td>强制系统沿预设"滑模面"滑动，对模型误差和扰动极鲁棒</td>
-</tr>
-<tr>
-<td>13</td>
-<td>反步法 (Backstepping)</td>
-<td>⭐⭐⭐⭐⭐</td>
-<td>从内到外逐层构造 Lyapunov 函数，处理严格反馈非线性系统</td>
-</tr>
-<tr>
-<td>14</td>
-<td>反馈线性化</td>
-<td>⭐⭐⭐⭐⭐</td>
-<td>用非线性反馈把非线性系统"变成"线性系统再控制</td>
-</tr>
-</tbody>
-</table>
-<h2 id="_5">最优与预测（难度：⭐⭐⭐⭐ ~ ⭐⭐⭐⭐⭐）<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>#</th>
-<th>算法</th>
-<th>难度</th>
-<th>一句话核心</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>15</td>
-<td>MPC（模型预测控制）</td>
-<td>⭐⭐⭐⭐⭐</td>
-<td>每步在线解一个优化问题，自动驾驶/机器人的标配</td>
-</tr>
-<tr>
-<td>16</td>
-<td>自适应控制</td>
-<td>⭐⭐⭐⭐⭐</td>
-<td>在线估计系统参数变化，自动调整控制器</td>
-</tr>
-</tbody>
-</table>
-<h2 id="_6">推荐顺序<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>阶段1: 1→2 (PID+前馈，约1周)
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>阶段2: 3→4→5→6→7 (串级→状态空间→极点配置)
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>阶段3: 8→9→10 (LQR→LQG→卡尔曼)
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>阶段4: 其余按兴趣
+<h1 id="bilateral-filter">双边滤波（Bilateral Filter）<a class="headerlink" href="#bilateral-filter" title="Permanent link">&para;</a></h1>
+<h2 id="_1">一句话<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
+<p>高斯滤波的升级版——去噪的同时<strong>保住边缘不糊</strong>。秘密是：除了看像素距离，还看像素值像不像。</p>
+<h2 id="_2">问题：为什么高斯滤波会糊边缘<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<p>高斯滤波对邻域像素做加权平均：</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>输出 = Σ(邻域像素 × 高斯权重)
 </code></pre></div>
+<p>权重只看<strong>空间距离</strong>：离中心越近权重越大，越远越小。</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>边缘处的情况：
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>  暗区             亮区
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>[ 50  52  48 | 200  205  198 ]
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>               ↑
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>          这是边缘
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>高斯核罩在边缘上时：
+<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>- 核里既有暗区像素(~50) 又有亮区像素(~200)
+<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>- 强行把它们平均 → 变成灰色(~125)
+<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>- 边缘消失了——本来该是锐利的跳变，被抹成平滑过渡
+</code></pre></div>
+<p>这就是所有线性滤波器的根本问题：<strong>它假设邻域里所有像素都该参与平均，不管它们是不是来自同一个物体。</strong></p>
+<h2 id="_3">双边滤波怎么解决的<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<p>多加一个维度来衡量两个像素"值不值得"互相影响：</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>传统高斯:
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>  权重 = f(像素A离像素B有多远)        ← 只看空间距离
+<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>
+<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>双边滤波:
+<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>  权重 = f(空间距离) × f(像素值差异)   ← 空间近 AND 值相近，两个条件都满足才行
+</code></pre></div>
+<p>这就是"双边"——两个核：</p>
+<ol>
+<li><strong>空间核 (Spatial Kernel)</strong>：和普通高斯一样，距离越远权重越小</li>
+<li><strong>值域核 (Range Kernel)</strong>：像素值差得越多权重越小</li>
+</ol>
+<h2 id="_4">数学表达<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
+<p>对图像上某个位置 <code>p</code>，输出像素值：</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>BF(p) = ──────────── Σ G_s(||p - q||) · G_r(|I(p) - I(q)|) · I(q)
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>         W_p      q∈邻域
+</code></pre></div>
+<p>其中：
+- <code>G_s</code> = 空间高斯函数，参数 σ_s（空间标准差）
+- <code>G_r</code> = 值域高斯函数，参数 σ_r（值域标准差）
+- <code>W_p</code> = 所有权重之和（归一化常数）</p>
+<h2 id="_r">关掉 σ_r 就退化成高斯<a class="headerlink" href="#_r" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>σ_r → ∞   →   G_r 对所有像素值差异都是 1   →   变回普通高斯滤波
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>σ_r → 0   →   只有像素值完全相同的才能互相影响   →   什么也不做（原图）
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>σ_r = 合适值 → 平滑平坦区域，保护边缘
+</code></pre></div>
+<h2 id="_5">直观图解<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>       空间近         值也相近
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>       ↓              ↓
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>边缘两侧的像素：
+<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>  (50, 50) 和 (48, 50)   → 空间近 ✓，值相近 ✓ → 权重高 → 互相影响
+<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a>  (50, 50) 和 (200, 50)  → 空间近 ✓，值差 150 ✗ → 权重≈0 → 不影响
+<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a>  暗区内部互相平均         暗区和亮区互不干扰
+</code></pre></div>
+<p>效果就是：<strong>平坦区域里照常平滑（去噪），走到边缘时不跨越（保住边缘）。</strong></p>
+<h2 id="_6">两个参数的作用<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>参数</th>
+<th>作用</th>
+<th>调大</th>
+<th>调小</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>σ_s（空间）</td>
+<td>控制"多远算邻居"</td>
+<td>更模糊，更大范围的平滑</td>
+<td>更锐利，只有很近的像素互相影响</td>
+</tr>
+<tr>
+<td>σ_r（值域）</td>
+<td>控制"多像才算同类"</td>
+<td>更模糊，能跨越大一点的亮度差（更像高斯）</td>
+<td>更保边，只有很接近的亮度才互相影响</td>
+</tr>
+</tbody>
+</table>
+<p>典型设置：
+- σ_s = 2~5 像素（空间范围）
+- σ_r = 10~30 （灰度值范围，0-255 中差 30 以内算"同类"）</p>
+<h2 id="_7">和同类算法的对比<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>算法</th>
+<th>去噪</th>
+<th>保边</th>
+<th>计算量</th>
+<th>适用场景</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gaussian Blur</td>
+<td>✓✓</td>
+<td>✗</td>
+<td>低</td>
+<td>预处理，不在乎边缘时</td>
+</tr>
+<tr>
+<td>Median Filter</td>
+<td>✓</td>
+<td>✓</td>
+<td>中</td>
+<td>椒盐噪声</td>
+</tr>
+<tr>
+<td><strong>Bilateral</strong></td>
+<td>✓✓</td>
+<td>✓✓</td>
+<td>高</td>
+<td>去噪需要保边时</td>
+</tr>
+<tr>
+<td>Non-Local Means</td>
+<td>✓✓✓</td>
+<td>✓✓</td>
+<td>很高</td>
+<td>纹理丰富的高噪图像</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Bilateral 的核心 trade-off</strong>：效果好，但计算量大。每个像素都要在邻域里逐像素算两个高斯权重——σ_r 不是固定卷积核了，每个像素位置的核都不一样（因为值域权重随局部像素值变化）。这是它在 FPGA 上不好做的原因——不是简单的固定核卷积，不能直接套流水线。</p>
+<h2 id="guided-filter">延伸：引导滤波 (Guided Filter)<a class="headerlink" href="#guided-filter" title="Permanent link">&para;</a></h2>
+<p>双边滤波的继任者，2003 年提出。同样能保边去噪，但：
+- 复杂度 O(N) 而不是 O(N×kernel_size)
+- 没有双边滤波的"梯度反转"伪影
+- 在去雾、抠图、上采样等场景更好用</p>
+<p>学完双边滤波后可以看这个。</p>
+<h2 id="_8">总结<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h2>
+<blockquote>
+<p>双边滤波的本质：两个像素要互相影响，光"离得近"不够，还得"长得像"。这个直觉——同时考虑空间和值域——是图像处理里一个重要的思维模式，后面很多更高级的算法都在用。</p>
+</blockquote>
 
 
 
@@ -4953,10 +5044,10 @@
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.sections", "navigation.indexes", "search.highlight", "search.suggest", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../../..", "features": ["navigation.instant", "navigation.tracking", "navigation.tabs", "navigation.sections", "navigation.indexes", "search.highlight", "search.suggest", "content.code.copy"], "search": "../../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.79ae519e.min.js"></script>
+      <script src="../../../assets/javascripts/bundle.79ae519e.min.js"></script>
       
     
   </body>

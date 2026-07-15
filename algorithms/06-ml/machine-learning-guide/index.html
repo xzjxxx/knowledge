@@ -11,10 +11,10 @@
       
       
       
-        <link rel="prev" href="../">
+        <link rel="prev" href="../../05-numerical/numerical-methods-guide/">
       
       
-        <link rel="next" href="../../signal/">
+        <link rel="next" href="../../../analog-electronics/">
       
       
         
@@ -25,7 +25,7 @@
     
     
       
-        <title>双边滤波 - 学习知识库</title>
+        <title>机器学习 - 学习知识库</title>
       
     
     
@@ -74,7 +74,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#bilateral-filter" class="md-skip">
+        <a href="#_1" class="md-skip">
           跳转至
         </a>
       
@@ -108,7 +108,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              双边滤波
+              机器学习
             
           </span>
         </div>
@@ -597,7 +597,35 @@
   
   
     <li class="md-nav__item">
-      <a href="../../control/" class="md-nav__link">
+      <a href="../../01-ds-algo/data-structures-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数据结构与算法
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../02-control/control-theory-guide/" class="md-nav__link">
         
   
   
@@ -625,7 +653,7 @@
   
   
     <li class="md-nav__item">
-      <a href="../../control/pid/" class="md-nav__link">
+      <a href="../../02-control/pid/" class="md-nav__link">
         
   
   
@@ -653,7 +681,35 @@
   
   
     <li class="md-nav__item">
-      <a href="../" class="md-nav__link">
+      <a href="../../03-signal/signal-processing-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    信号处理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-image/image-processing-guide/" class="md-nav__link">
         
   
   
@@ -661,6 +717,62 @@
     
   
     图像处理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../04-image/bilateral-filter/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    双边滤波
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../05-numerical/numerical-methods-guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数值计算
   
 
     
@@ -697,7 +809,7 @@
   <span class="md-ellipsis">
     
   
-    双边滤波
+    机器学习
   
 
     
@@ -715,7 +827,7 @@
   <span class="md-ellipsis">
     
   
-    双边滤波
+    机器学习
   
 
     
@@ -741,79 +853,74 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        一句话
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        问题：为什么高斯滤波会糊边缘
+        一、监督学习
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
+    <nav class="md-nav" aria-label="一、监督学习">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        双边滤波怎么解决的
+        线性回归
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        数学表达
+        逻辑回归
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#_r" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        关掉 σ_r 就退化成高斯
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#_5" class="md-nav__link">
     <span class="md-ellipsis">
       
-        直观图解
+        决策树
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#_6" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#svm" class="md-nav__link">
     <span class="md-ellipsis">
       
-        两个参数的作用
+        SVM（支持向量机）
       
     </span>
   </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        集成学习
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -821,21 +928,60 @@
   <a href="#_7" class="md-nav__link">
     <span class="md-ellipsis">
       
-        和同类算法的对比
+        二、无监督学习
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="二、无监督学习">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#k-means" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        K-Means 聚类
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#guided-filter" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#dbscan" class="md-nav__link">
     <span class="md-ellipsis">
       
-        延伸：引导滤波 (Guided Filter)
+        DBSCAN
       
     </span>
   </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pca" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PCA（主成分分析）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#t-sne-umap" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        t-SNE / UMAP——可视化降维
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -843,10 +989,71 @@
   <a href="#_8" class="md-nav__link">
     <span class="md-ellipsis">
       
-        总结
+        三、模型评估
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="三、模型评估">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#vs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        过拟合 vs 欠拟合
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        正则化
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        交叉验证
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        评估指标
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        类别不平衡
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -854,118 +1061,6 @@
   
 </nav>
       
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../signal/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    信号处理
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ds-algo/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    数据结构
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../numerical/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    数值计算
-  
-
-    
-  </span>
-  
-  
-
-      </a>
-    </li>
-  
-
-              
-            
-              
-                
-  
-  
-  
-  
-    <li class="md-nav__item">
-      <a href="../../ml/" class="md-nav__link">
-        
-  
-  
-  <span class="md-ellipsis">
-    
-  
-    机器学习
-  
-
-    
-  </span>
-  
-  
-
-      </a>
     </li>
   
 
@@ -4717,79 +4812,74 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#_1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        一句话
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
   <a href="#_2" class="md-nav__link">
     <span class="md-ellipsis">
       
-        问题：为什么高斯滤波会糊边缘
+        一、监督学习
       
     </span>
   </a>
   
-</li>
-      
-        <li class="md-nav__item">
+    <nav class="md-nav" aria-label="一、监督学习">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#_3" class="md-nav__link">
     <span class="md-ellipsis">
       
-        双边滤波怎么解决的
+        线性回归
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#_4" class="md-nav__link">
     <span class="md-ellipsis">
       
-        数学表达
+        逻辑回归
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#_r" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        关掉 σ_r 就退化成高斯
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
+        
+          <li class="md-nav__item">
   <a href="#_5" class="md-nav__link">
     <span class="md-ellipsis">
       
-        直观图解
+        决策树
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#_6" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#svm" class="md-nav__link">
     <span class="md-ellipsis">
       
-        两个参数的作用
+        SVM（支持向量机）
       
     </span>
   </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_6" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        集成学习
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -4797,21 +4887,60 @@
   <a href="#_7" class="md-nav__link">
     <span class="md-ellipsis">
       
-        和同类算法的对比
+        二、无监督学习
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="二、无监督学习">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#k-means" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        K-Means 聚类
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#guided-filter" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#dbscan" class="md-nav__link">
     <span class="md-ellipsis">
       
-        延伸：引导滤波 (Guided Filter)
+        DBSCAN
       
     </span>
   </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pca" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        PCA（主成分分析）
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#t-sne-umap" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        t-SNE / UMAP——可视化降维
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -4819,10 +4948,71 @@
   <a href="#_8" class="md-nav__link">
     <span class="md-ellipsis">
       
-        总结
+        三、模型评估
       
     </span>
   </a>
+  
+    <nav class="md-nav" aria-label="三、模型评估">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#vs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        过拟合 vs 欠拟合
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_9" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        正则化
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_10" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        交叉验证
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_11" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        评估指标
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#_12" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        类别不平衡
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -4843,145 +5033,52 @@
 
 
 
-<h1 id="bilateral-filter">双边滤波（Bilateral Filter）<a class="headerlink" href="#bilateral-filter" title="Permanent link">&para;</a></h1>
-<h2 id="_1">一句话<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h2>
-<p>高斯滤波的升级版——去噪的同时<strong>保住边缘不糊</strong>。秘密是：除了看像素距离，还看像素值像不像。</p>
-<h2 id="_2">问题：为什么高斯滤波会糊边缘<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
-<p>高斯滤波对邻域像素做加权平均：</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>输出 = Σ(邻域像素 × 高斯权重)
-</code></pre></div>
-<p>权重只看<strong>空间距离</strong>：离中心越近权重越大，越远越小。</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>边缘处的情况：
-<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
-<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>  暗区             亮区
-<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>[ 50  52  48 | 200  205  198 ]
-<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>               ↑
-<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>          这是边缘
-<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>
-<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>高斯核罩在边缘上时：
-<a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>- 核里既有暗区像素(~50) 又有亮区像素(~200)
-<a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>- 强行把它们平均 → 变成灰色(~125)
-<a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>- 边缘消失了——本来该是锐利的跳变，被抹成平滑过渡
-</code></pre></div>
-<p>这就是所有线性滤波器的根本问题：<strong>它假设邻域里所有像素都该参与平均，不管它们是不是来自同一个物体。</strong></p>
-<h2 id="_3">双边滤波怎么解决的<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
-<p>多加一个维度来衡量两个像素"值不值得"互相影响：</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>传统高斯:
-<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>  权重 = f(像素A离像素B有多远)        ← 只看空间距离
-<a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>
-<a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>双边滤波:
-<a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>  权重 = f(空间距离) × f(像素值差异)   ← 空间近 AND 值相近，两个条件都满足才行
-</code></pre></div>
-<p>这就是"双边"——两个核：</p>
-<ol>
-<li><strong>空间核 (Spatial Kernel)</strong>：和普通高斯一样，距离越远权重越小</li>
-<li><strong>值域核 (Range Kernel)</strong>：像素值差得越多权重越小</li>
-</ol>
-<h2 id="_4">数学表达<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
-<p>对图像上某个位置 <code>p</code>，输出像素值：</p>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>BF(p) = ──────────── Σ G_s(||p - q||) · G_r(|I(p) - I(q)|) · I(q)
-<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>         W_p      q∈邻域
-</code></pre></div>
-<p>其中：
-- <code>G_s</code> = 空间高斯函数，参数 σ_s（空间标准差）
-- <code>G_r</code> = 值域高斯函数，参数 σ_r（值域标准差）
-- <code>W_p</code> = 所有权重之和（归一化常数）</p>
-<h2 id="_r">关掉 σ_r 就退化成高斯<a class="headerlink" href="#_r" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>σ_r → ∞   →   G_r 对所有像素值差异都是 1   →   变回普通高斯滤波
-<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>σ_r → 0   →   只有像素值完全相同的才能互相影响   →   什么也不做（原图）
-<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>σ_r = 合适值 → 平滑平坦区域，保护边缘
-</code></pre></div>
-<h2 id="_5">直观图解<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
-<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>       空间近         值也相近
-<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>       ↓              ↓
-<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>
-<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>边缘两侧的像素：
-<a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>  (50, 50) 和 (48, 50)   → 空间近 ✓，值相近 ✓ → 权重高 → 互相影响
-<a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a>  (50, 50) 和 (200, 50)  → 空间近 ✓，值差 150 ✗ → 权重≈0 → 不影响
-<a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a>  暗区内部互相平均         暗区和亮区互不干扰
-</code></pre></div>
-<p>效果就是：<strong>平坦区域里照常平滑（去噪），走到边缘时不跨越（保住边缘）。</strong></p>
-<h2 id="_6">两个参数的作用<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>参数</th>
-<th>作用</th>
-<th>调大</th>
-<th>调小</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>σ_s（空间）</td>
-<td>控制"多远算邻居"</td>
-<td>更模糊，更大范围的平滑</td>
-<td>更锐利，只有很近的像素互相影响</td>
-</tr>
-<tr>
-<td>σ_r（值域）</td>
-<td>控制"多像才算同类"</td>
-<td>更模糊，能跨越大一点的亮度差（更像高斯）</td>
-<td>更保边，只有很接近的亮度才互相影响</td>
-</tr>
-</tbody>
-</table>
-<p>典型设置：
-- σ_s = 2~5 像素（空间范围）
-- σ_r = 10~30 （灰度值范围，0-255 中差 30 以内算"同类"）</p>
-<h2 id="_7">和同类算法的对比<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>算法</th>
-<th>去噪</th>
-<th>保边</th>
-<th>计算量</th>
-<th>适用场景</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Gaussian Blur</td>
-<td>✓✓</td>
-<td>✗</td>
-<td>低</td>
-<td>预处理，不在乎边缘时</td>
-</tr>
-<tr>
-<td>Median Filter</td>
-<td>✓</td>
-<td>✓</td>
-<td>中</td>
-<td>椒盐噪声</td>
-</tr>
-<tr>
-<td><strong>Bilateral</strong></td>
-<td>✓✓</td>
-<td>✓✓</td>
-<td>高</td>
-<td>去噪需要保边时</td>
-</tr>
-<tr>
-<td>Non-Local Means</td>
-<td>✓✓✓</td>
-<td>✓✓</td>
-<td>很高</td>
-<td>纹理丰富的高噪图像</td>
-</tr>
-</tbody>
-</table>
-<p><strong>Bilateral 的核心 trade-off</strong>：效果好，但计算量大。每个像素都要在邻域里逐像素算两个高斯权重——σ_r 不是固定卷积核了，每个像素位置的核都不一样（因为值域权重随局部像素值变化）。这是它在 FPGA 上不好做的原因——不是简单的固定核卷积，不能直接套流水线。</p>
-<h2 id="guided-filter">延伸：引导滤波 (Guided Filter)<a class="headerlink" href="#guided-filter" title="Permanent link">&para;</a></h2>
-<p>双边滤波的继任者，2003 年提出。同样能保边去噪，但：
-- 复杂度 O(N) 而不是 O(N×kernel_size)
-- 没有双边滤波的"梯度反转"伪影
-- 在去雾、抠图、上采样等场景更好用</p>
-<p>学完双边滤波后可以看这个。</p>
-<h2 id="_8">总结<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h2>
+<h1 id="_1">机器学习基础<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
 <blockquote>
-<p>双边滤波的本质：两个像素要互相影响，光"离得近"不够，还得"长得像"。这个直觉——同时考虑空间和值域——是图像处理里一个重要的思维模式，后面很多更高级的算法都在用。</p>
+<p>机器学习的本质：从数据中学习模式，用这个模式对未见过的数据做预测。核心问题是"泛化"——模式能不能迁移到新的数据上？</p>
 </blockquote>
+<hr />
+<h2 id="_2">一、监督学习<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h2>
+<h3 id="_3">线性回归<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h3>
+<p>用一个直线拟合数据。优化准则：最小化预测值和实际值的<strong>平方误差和</strong>。有闭合解（正规方程）——不需要梯度下降。正则化在损失函数中加入对权重的惩罚：L1（Lasso，产生稀疏解——某些特征权重变为 0）和 L2（Ridge，防止过大权重）。</p>
+<h3 id="_4">逻辑回归<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h3>
+<p>用 S 形曲线拟合二分类问题。输出的不是类别标签而是"属于第一类的概率"——概率 &gt;0.5 判定为第一类，&lt;0.5 判定为第二类。Logit 函数对概率做对数变换后——逻辑回归等价于线性模型。逻辑回归是理解"模型→概率→决策"的基本模式的最简单入口。</p>
+<h3 id="_5">决策树<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h3>
+<p>用一系列是/否的问题对样本进行分组。每个节点对应一个特征的一个取值判断。选择特征的标准：信息增益（ID3）、信息增益比（C4.5）、Gini 不纯度（CART）。</p>
+<p>树的优点是直观可解释——每个判断都对应一个人能理解的特征规则。缺点是上述的拆分只是局部最优——容易过拟合。解决方案：剪枝（预剪枝——在分裂时做限制；后剪枝——生成后去掉不重要的分裂）。</p>
+<h3 id="svm">SVM（支持向量机）<a class="headerlink" href="#svm" title="Permanent link">&para;</a></h3>
+<p>找到空间中的"最宽分隔带"——两个类别之间距离分隔面最远的点就是支持向量。SVM 的核心创新是核技巧：通过一个"核函数"将非线性可分的数据映射到高维空间——在高维空间中找一个线性分隔面。SVM 在小样本量的场景中训练速度快且分类效果好，但在大数据量场景中训练时间过长。</p>
+<h3 id="_6">集成学习<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h3>
+<p><strong>Bagging（随机森林）</strong>：生成多个决策树，每棵树的训练数据是对原始数据的随机自助采样。每棵树的预测结果多数投票。随机森林中每棵树只随机抽取部分特征——增加了树之间的差异性，降低了整体方差。</p>
+<p><strong>Boosting</strong>：顺序生成多个弱模型——每个新的弱模型聚焦于前一个模型的"难分类的样本"（给错分类样本更高的权重）。AdaBoost 对误差样本赋高权重。GBDT（梯度提升决策树）用梯度下降优化——每棵新树是前一棵树的"残差"（未被拟合的部分）的估计值。XGBoost 是工程化的 GBDT 加速版——加了正则化、并行处理和缺失值处理。</p>
+<hr />
+<h2 id="_7">二、无监督学习<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h2>
+<h3 id="k-means">K-Means 聚类<a class="headerlink" href="#k-means" title="Permanent link">&para;</a></h3>
+<p>随机选 K 个点作为初始聚类中心 → 每个样本分给最近的中心 → 重新计算每个聚类的新中心 → 重复直到中心不再变化。</p>
+<p>K-Means 需要事先确定 K。Elbow 法通过画 SSE（平方误差和）随 K 变化的曲线，找到肘部位置为最合适的 K。K-Means 的缺点：对初始点敏感、不能处理非凸形状的聚类。</p>
+<h3 id="dbscan">DBSCAN<a class="headerlink" href="#dbscan" title="Permanent link">&para;</a></h3>
+<p>不需要事先确定聚类数。基于两点之间"密度可达"的连接关系形成聚类——密度高度集中的区域成为同一个聚类。孤立在低密度区域中的点被标记为噪声。DBSCAN 的优点是能发现任意形状的聚类且自动处理噪声，但密度差异很大的聚类中效果差。</p>
+<h3 id="pca">PCA（主成分分析）<a class="headerlink" href="#pca" title="Permanent link">&para;</a></h3>
+<p>找到数据方差最大的方向（第一主成分），再找与第一主成分正交的方差最大方向（第二主成分），依此类推。本质是对协方差矩阵做特征值分解（或对数据矩阵做 SVD）。</p>
+<p>PCA 是降维的核心工具——保留前 K 个主成分就能保留大部分信息。选择 K 的原则是保留的主成分对应总方差达到要求的累积贡献率（通常 95%）。PCA 假定方差最大的方向就是最"重要"的方向——但这在一些场景中可能本末倒置。</p>
+<h3 id="t-sne-umap">t-SNE / UMAP——可视化降维<a class="headerlink" href="#t-sne-umap" title="Permanent link">&para;</a></h3>
+<p>PCA 是线性映射，不适合非线性的数据结构。t-SNE 将高维空间中相近的点映射到低维空间后保持接近，相近的点被拉近，远离的点被推开。适合数据可视化——直观看出样本中是否存在自然分组。缺点是非确定性——每次结果不同、不适合作为下游分类器的输入特征。</p>
+<hr />
+<h2 id="_8">三、模型评估<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h2>
+<h3 id="vs">过拟合 vs 欠拟合<a class="headerlink" href="#vs" title="Permanent link">&para;</a></h3>
+<p><strong>过拟合</strong>：模型对训练集表现极好，对新数据表现差——"背了题库，没理解知识点"。症状：训练误差远小于验证误差（2 倍以上）。</p>
+<p><strong>欠拟合</strong>：模型对训练集本身就表现差——"连题库都背不下来"。增加模型复杂度或加入更多特征可以缓解。</p>
+<h3 id="_9">正则化<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h3>
+<p>给损失函数加惩罚项——限制模型不要过度拟合。L1（LASSO）产生的稀疏解有助于特征选择。L2（Ridge）对所有参数施加一致的收缩效果。 ElasticNet 结合了 L1 和 L2——兼具两者的优势。</p>
+<h3 id="_10">交叉验证<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h3>
+<p>一个很实用的评估技巧：将数据分成 K 折——每次用 K-1 折训练、1 折验证，平均所有 K 次的结果。真实反映了模型对新数据的平均预测能力，防止某一次随机分组的异常影响结论。K 通常取 5 或 10。</p>
+<h3 id="_11">评估指标<a class="headerlink" href="#_11" title="Permanent link">&para;</a></h3>
+<p><strong>Precision 精确率</strong>：判定为"正例"的样本中，实际确实是正例的比例。<strong>Recall 召回率</strong>：所有真正的正例中，被模型判为"正例"的比例。</p>
+<p><strong>F1 Score</strong> = 精确率和召回率的调和平均数——把精确和召回纳入单一指标。</p>
+<p><strong>ROC / AUC</strong>：ROC 横轴=假阳率，纵轴=真阳率。AUC 是 ROC 曲线下的面积——"随机给一个正例和一个负例，模型认为正例比负例更高的概率"。AUC = 0.85 表示模型有相当大的辨别能力。</p>
+<h3 id="_12">类别不平衡<a class="headerlink" href="#_12" title="Permanent link">&para;</a></h3>
+<p>正例数量远少于负例（例：1000 个交易中只有 5 个欺诈）。模型偏向预测为负例以"获得高准确率"——但漏掉所有正例意味着这个模型没有任何用处。</p>
+<p>应对方法：对少数类采样更多样本（过采样）、对多数类丢弃部分样本（欠采样）、SMOTE 人工合成少数类样本、使用对类别敏感的损失函数如 Focal Loss。</p>
 
 
 
